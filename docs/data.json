@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 18:22",
-  "analysis_date": "2026-12-13",
+  "generated_at": "2026-12-14 18:47",
+  "analysis_date": "2026-12-14",
   "project_overview": {
     "project_name": "국내외 물류 뉴스 자동 브리핑 및 콘텐츠 아이디어 도출 시스템",
     "purpose": "국내외 물류 뉴스를 자동 수집·정리해 대표가 빠르게 핵심 이슈를 파악하고 콘텐츠 기획에 활용할 수 있도록 돕는 시스템",
@@ -13,78 +13,78 @@
     "final_deliverable": "테오시스 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "항만 보안 및 환경 규제 대응과 함께, 금리 인상에 따른 중장기 물류비용 증가 우려가 제기되고 있습니다. 국내외 주요 현안을 점검하여 선제적인 리스크 관리가 필요한 시점입니다.",
-    "국내동향": "해양수산부가 전국 항만 합동 보안 훈련 세미나를 개최하여 항만시설 보안 체계 내실화를 도모했습니다. 또한 한국해양교통안전공단이 해운·조선업계를 대상으로 국제 환경규제 대응 지원 설명회를 열며 규제 대응력을 높이고 있습니다.",
-    "해외동향": "내륙항만(Dry Port) 및 철도-해상 연계 물류 파이프라인의 텔레메트리 시스템을 겨냥한 보안 위협이 대두되고 있습니다. 아울러 미 연방준비제도(Fed)의 금리 인상 기조가 2027년 화물 수요와 물류 비용에 미칠 영향에 대한 우려가 커지고 있습니다.",
-    "리스크포인트": "내륙 및 철도-해상 연계 물류 시스템에 대한 사이버 보안 위협이 현실화되고 있어 철저한 대비가 요구됩니다. 또한 금리 인상에 따른 물류비용 상승 압박이 중장기 수익성에 부정적인 영향을 미칠 수 있습니다.",
-    "기회포인트": "정부와 유관기관이 주도하는 항만 보안 및 환경규제 대응 지원 사업을 적극 활용하여 사내 보안 체계와 규제 대응 역량을 고도화할 수 있습니다. 변화하는 정책 방향에 발맞추어 선제적인 프로세스 정비가 가능합니다.",
-    "오늘의한줄": "사이버 보안 위협과 거시경제적 비용 증가 요인에 선제적으로 대응하여 물류 안정성을 확보해야 합니다."
+    "총평": "국내 주요 항만 공사의 스마트 물류 혁신 수상과 함께 글로벌 공급망 불안정 및 콜드체인 확장 움직임이 주목되는 하루입니다. 항만 자동화와 디지털 전환이 가속화되는 한편, 해외에서는 공급망 차질이 여전히 영세 기업의 리스크로 작용하고 있습니다.",
+    "국내동향": "여수광양항만공사가 '피지컬 AI 항만' 실증으로 미래성장 최우수상을 수상했으며, 부산항만공사는 '올컨e' 앱과 전자인수도증 도입으로 물류 디지털 전환 우수상을 받았습니다. 또한 정부는 2030년 K-푸드 수출 210억 달러 달성을 위해 비관세장벽 대응 전략을 추진하며 콜드체인 및 통관 지원을 강화하고 있습니다.",
+    "해외동향": "미국 소상공인의 93%가 해운 공급망 차질로 경영상 타격을 입어 글로벌 물류 네트워크의 불안정이 여전히 리스크로 작용하고 있습니다. 한편 물류 기업 ITE는 전 JR화물 회장을 영입하여 제약 및 신선식품 중심의 콜드체인 글로벌 확장을 본격화하고 있습니다.",
+    "리스크포인트": "글로벌 해운 공급망의 혼란과 운송 지연이 비용 상승으로 이어져 시장 전반에 부담을 주고 있습니다. K-푸드 등 수출 확대 시 발생할 수 있는 해외 통관 및 비관세장벽 리스크에 대한 선제적 대비가 필요합니다.",
+    "기회포인트": "정부의 K-푸드 수출 지원 정책과 연계한 콜드체인 물류 시장 진출 기회가 확대되고 있습니다. 국내 항만들의 AI 및 디지털 전환 사례를 벤치마킹하여 자사 물류 현장의 자동화 수준을 높일 수 있습니다.",
+    "오늘의한줄": "항만 물류의 디지털·AI 전환 가속화와 함께, 글로벌 공급망 리스크 관리 및 콜드체인 역량 강화가 핵심 과제입니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video - Howl.Link",
-      "display_title": "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video - Howl.Link",
-      "original_title": "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video - Howl.Link",
+      "region": "국내",
+      "classification": "국내",
+      "source": "물류신문",
+      "title": "여수광양항만공사, 공공혁신 최우수상 수상 ('피지컬 AI 항만')",
+      "display_title": "여수광양항만공사, 공공혁신 최우수상 수상 ('피지컬 AI 항만')",
+      "original_title": "여수광양항만공사, 공공혁신 최우수상 수상",
       "summary": [
-        "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video...",
-        "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video...",
-        "항만·해운 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "여수광양항만이 '제2회 공공기관 혁신성과 경진대회' 미래성장 부문 최우수상을 받았습니다.",
+        "광양항 테스트베드를 활용한 '피지컬 AI 항만' 구축으로 첨단 항만 기술 실증을 선도하고 있습니다.",
+        "가상 환경과 실제 환경의 교차 검증을 통해 스마트 항만 기술의 신뢰성을 크게 높였습니다."
       ],
-      "summary_text": "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video... Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video... 항만·해운 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video Howl.Link",
-      "category": "항만·해운",
-      "importance": 5,
-      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
-      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
+      "summary_text": "여수광양항만이 '제2회 공공기관 혁신성과 경진대회' 미래성장 부문 최우수상을 받았습니다. 광양항 테스트베드를 활용한 '피지컬 AI 항만' 구축으로 첨단 항만 기술 실증을 선도하고 있습니다. 가상 환경과 실제 환경의 교차 검증을 통해 스마트 항만 기술의 신뢰성을 크게 높였습니다.",
+      "description": "여수광양항만공사가 AI 항만 신기술과 가상-실제 교차 검증 '피지컬 AI' 체계 구축 성과로 공공기관 혁신 최우수상을 수상했습니다.",
+      "category": "자동화·기술",
+      "importance": 9,
+      "reason": "항만 물류의 완전 자동화 및 AI 트윈(Twin) 기술 도입은 향후 물류 생산성을 결정짓는 핵심 투자 방향이기 때문입니다.",
+      "content_angle": "항만 물류의 미래인 피지컬 AI와 디지털 월드 모델 적용 사례를 소개하는 기술 혁신 콘텐츠로 최적입니다.",
       "keywords": [
-        "ai",
-        "attack",
-        "concor",
-        "dry"
+        "여수광양항만공사",
+        "피지컬AI",
+        "스마트항만",
+        "AI항만기술"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vbmJqTl9JbENhcGJPTnRpQTg3MXBUYlloai02d0tEb2VKN2tqZ2wzWXpjYWYwVjhoZXhv?oc=5",
-      "published": "2026-12-13 02:59",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323995",
+      "published": "2026-12-14 16:07",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Logistics Management",
-      "title": "Fed rate hike raises concerns about 2027 freight demand and logistics costs",
-      "display_title": "Fed rate hike raises concerns about 2027 freight demand and logistics costs",
-      "original_title": "Fed rate hike raises concerns about 2027 freight demand and logistics costs",
+      "region": "국내",
+      "classification": "국내",
+      "source": "물류신문",
+      "title": "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상",
+      "display_title": "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상",
+      "original_title": "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상",
       "summary": [
-        "Fed rate hike raises concerns about 2027 freight demand and logistics costs",
-        "With the Federal Reserve recently announcung that it raised the target rate, for the federal funds rate, which...",
-        "항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "부산항만공사가 한국행정학회 주최 공공기관 혁신경진대회에서 우수상을 수상했습니다.",
+        "스마트폰 앱 '올컨e'와 전자인수도증 도입을 통해 화물차 운전자들의 편의와 안전을 대폭 개선했습니다.",
+        "항만 물류 디지털 전환을 통한 공공 서비스 혁신 대표 사례로 주목받고 있습니다."
       ],
-      "summary_text": "Fed rate hike raises concerns about 2027 freight demand and logistics costs With the Federal Reserve recently announcung that it raised the target rate, for the federal funds rate, which... 항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "With the Federal Reserve recently announcung that it raised the target rate, for the federal funds rate, which comes from its Federal Open Market Committee (FOMC) by 0.25%, to 4%-to-4.25%, it did not come as a surprise, given that it was largely expected.",
-      "category": "항공·운송",
-      "importance": 5,
-      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
-      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
+      "summary_text": "부산항만공사가 한국행정학회 주최 공공기관 혁신경진대회에서 우수상을 수상했습니다. 스마트폰 앱 '올컨e'와 전자인수도증 도입을 통해 화물차 운전자들의 편의와 안전을 대폭 개선했습니다. 항만 물류 디지털 전환을 통한 공공 서비스 혁신 대표 사례로 주목받고 있습니다.",
+      "description": "부산항만공사가 스마트폰 앱 '올컨e'와 전자인수도증, 가상 게이트 도입 등 화물차 운전자 안전 및 편의 혁신 성과로 우수상을 받았습니다.",
+      "category": "자동화·기술",
+      "importance": 8,
+      "reason": "트럭킹 및 항만 게이트 물류 효율화와 운전자 안전 문제를 디지털 기술로 해결한 실효적 사례이기 때문입니다.",
+      "content_angle": "디지털 물류(전자인수도증, 가상게이트) 도입이 현장 작업자와 화물차 기사에게 주는 실질적 혜택을 분석하는 콘텐츠에 적합합니다.",
       "keywords": [
-        "federal",
-        "it",
-        "rate",
-        "25"
+        "부산항만공사",
+        "올컨e",
+        "전자인수도증",
+        "물류디지털화"
       ],
-      "link": "https://www.logisticsmgmt.com/article/fed_rate_hike_raise_concerns_about_2027_freight_demand_and_logistics_costs",
-      "published": "2026-12-12 01:46",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324000",
+      "published": "2026-12-14 16:14",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -92,132 +92,133 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "해양수산부, ‘전국 항만 합동 보안 훈련 세미나’ 개최",
-      "display_title": "해양수산부, ‘전국 항만 합동 보안 훈련 세미나’ 개최",
-      "original_title": "해양수산부, ‘전국 항만 합동 보안 훈련 세미나’ 개최",
+      "title": "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
+      "display_title": "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
+      "original_title": "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
       "summary": [
-        "해양수산부(장관 황종우)는 지난 10일 정부세종청사 6동 대강당에서 ‘전국 항만 합동 보안 훈련 세미나’를 개최했다고 밝혔다.전국 항만 합동 보안 훈련 세미나는 항만시설의 보안 우수 사례를 확산하기...",
-        "올해는 지방해양수산청, 항만공사와 자회사, 한국선급, 한국해양교통안전공단, 민간 항만시설 보안 담당자 등 약 300명이 참석했다.항만보안 체계 내실화를 주제로 한 올해 우수 사례 경진대회에서는 울산...",
-        "정책·공공 관점에서 시사점을 점검할 필요가 있습니다."
+        "식약처 등 관계부처가 합동으로 K-푸드 비관세장벽 대응 전략을 수립했습니다.",
+        "2030년 K-푸드 수출 210억 달러 달성을 위해 수출국의 규제 장벽을 넘는 체계적 지원을 추진합니다.",
+        "글로벌 물류 및 콜드체인 확대 과정에서 통관·규제 리스크를 선제적으로 관리하는 기반이 됩니다."
       ],
-      "summary_text": "해양수산부(장관 황종우)는 지난 10일 정부세종청사 6동 대강당에서 ‘전국 항만 합동 보안 훈련 세미나’를 개최했다고 밝혔다.전국 항만 합동 보안 훈련 세미나는 항만시설의 보안 우수 사례를 확산하기... 올해는 지방해양수산청, 항만공사와 자회사, 한국선급, 한국해양교통안전공단, 민간 항만시설 보안 담당자 등 약 300명이 참석했다.항만보안 체계 내실화를 주제로 한 올해 우수 사례 경진대회에서는 울산... 정책·공공 관점에서 시사점을 점검할 필요가 있습니다.",
-      "description": "해양수산부(장관 황종우)는 지난 10일 정부세종청사 6동 대강당에서 ‘전국 항만 합동 보안 훈련 세미나’를 개최했다고 밝혔다.전국 항만 합동 보안 훈련 세미나는 항만시설의 보안 우수 사례를 확산하기 위해 2013년부터 개최하고 있다. 올해는 지방해양수산청, 항만공사와 자회사, 한국선급, 한국해양교통안전공단, 민간 항만시설 보안 담당자 등 약 300명이 참석했다.항만보안 체계 내실화를 주제로 한 올해 우수 사례 경진대회에서는 울산항만공사의 ‘빈틈없는 보안 체계 구축’ 사례가 최우수상으로 선정됐다.울산항만공사는 경찰청 등 관계기관과 협",
+      "summary_text": "식약처 등 관계부처가 합동으로 K-푸드 비관세장벽 대응 전략을 수립했습니다. 2030년 K-푸드 수출 210억 달러 달성을 위해 수출국의 규제 장벽을 넘는 체계적 지원을 추진합니다. 글로벌 물류 및 콜드체인 확대 과정에서 통관·규제 리스크를 선제적으로 관리하는 기반이 됩니다.",
+      "description": "정부가 관계부처 합동으로 'K-푸드 비관세장벽 대응 전략'을 마련하여 2030년 수출 목표 달성을 위한 규제 대응 역량을 강화합니다.",
       "category": "정책·공공",
-      "importance": 5,
-      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
-      "content_angle": "정책 변화 해설, 실무 대응 가이드, 업계 영향 분석 콘텐츠로 활용할 수 있습니다.",
+      "importance": 8,
+      "reason": "식품 및 소비재 수출입 물류를 영위하는 기업에게 비관세장벽과 규제 대응은 물동량과 직결되는 핵심 변수이기 때문입니다.",
+      "content_angle": "K-푸드 글로벌 확장에 따른 콜드체인 물류 및 수출입 규제 대응 전략을 다루는 비즈니스 인사이트로 활용할 수 있습니다.",
       "keywords": [
-        "보안",
-        "전국",
-        "합동",
-        "항만"
+        "K-푸드",
+        "비관세장벽",
+        "수출물류",
+        "규제대응"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323976",
-      "published": "2026-12-11 18:07",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324002",
+      "published": "2026-12-14 16:12",
       "quality": {
         "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 4,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "한국해양교통안전공단, 해운·조선업계 국제 환경규제 대응 지원",
-      "display_title": "한국해양교통안전공단, 해운·조선업계 국제 환경규제 대응 지원",
-      "original_title": "한국해양교통안전공단, 해운·조선업계 국제 환경규제 대응 지원",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "미국 소상공인의 93%, 해운 공급망 차질로 타격",
+      "display_title": "미국 소상공인의 93%, 해운 공급망 차질로 타격",
+      "original_title": "93% of US small businesses negatively affected by shipping disruption, report finds - Logistics Manager",
       "summary": [
-        "한국해양교통안전공단, 해운·조선업계 국제 환경규제 대응 지원",
-        "한국해양교통안전공단(KOMSA, 이사장 안영철)은 지난 9일 부산항국제전시컨벤션센터(BPEX)에서 해양수산부와 함께 ‘2026년 하반기 해사분야 해양환경정책설명회’를 개최했다고 밝혔다.이번 설명회는...",
-        "정책·공공 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "미국 소상공인의 93%가 해운 공급망 혼란으로 인해 경영상 타격을 입었습니다.",
+        "글로벌 물류 네트워크의 불안정이 대기업뿐만 아니라 영세 기업의 생존까지 위협하고 있습니다.",
+        "운송 지연과 비용 상승이 최종 소비재 시장 전반의 비용 부담으로 전가되고 있음을 보여줍니다."
       ],
-      "summary_text": "한국해양교통안전공단, 해운·조선업계 국제 환경규제 대응 지원 한국해양교통안전공단(KOMSA, 이사장 안영철)은 지난 9일 부산항국제전시컨벤션센터(BPEX)에서 해양수산부와 함께 ‘2026년 하반기 해사분야 해양환경정책설명회’를 개최했다고 밝혔다.이번 설명회는... 정책·공공 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "한국해양교통안전공단(KOMSA, 이사장 안영철)은 지난 9일 부산항국제전시컨벤션센터(BPEX)에서 해양수산부와 함께 ‘2026년 하반기 해사분야 해양환경정책설명회’를 개최했다고 밝혔다.이번 설명회는 지난 11월 30일부터 12월 4일까지 영국 런던에서 열린 국제해사기구(IMO) 제85차 해양환경보호위원회(MEPC)의 주요 논의 동향을 공유하고 국내 해운·조선업계의 선제적인 규제 대응을 지원하기 위해 마련됐다.국내 해운·조선업계와 관련 기관 관계자 250여 명이 참석한 가운데 우리나라의 국제 해양환경규제 대응 방향을 소개하고 총 2부",
-      "category": "정책·공공",
-      "importance": 5,
-      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
-      "content_angle": "정책 변화 해설, 실무 대응 가이드, 업계 영향 분석 콘텐츠로 활용할 수 있습니다.",
+      "summary_text": "미국 소상공인의 93%가 해운 공급망 혼란으로 인해 경영상 타격을 입었습니다. 글로벌 물류 네트워크의 불안정이 대기업뿐만 아니라 영세 기업의 생존까지 위협하고 있습니다. 운송 지연과 비용 상승이 최종 소비재 시장 전반의 비용 부담으로 전가되고 있음을 보여줍니다.",
+      "description": "최신 보고서에 따르면 미국 소상공인의 93%가 최근 해운 및 물류 공급망 차질로 인해 부정적인 영향을 받은 것으로 나타났습니다.",
+      "category": "항만·해운",
+      "importance": 7,
+      "reason": "글로벌 해상 운송 불안정이 실물 경제와 소상공인 생태계에 미치는 파급력을 보여주는 지표이기 때문입니다.",
+      "content_angle": "글로벌 해운 물류 차질이 실물 경제와 중소 이커머스/유통업계에 미치는 연쇄 충격을 경고하는 인사이트로 활용할 수 있습니다.",
       "keywords": [
-        "해운",
-        "국내",
-        "국제",
-        "대응"
+        "공급망차질",
+        "해운위기",
+        "미국소상공인",
+        "물류비용"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323977",
-      "published": "2026-12-11 18:07",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2I4MS1KQnFOalFaRVQzZ01kMXJERDBWTDN3SzN5d0tYVzc4S0V0b2E1eE84ZTBPTjAzYzA1ZGFHMTM3LU94SWl2YVFXUVQwcHFRX1pSZk5mdXM5cjk4NnYtR0VOalRlXzFsX2EtOVFMQXpoSDRKYmVwd2F6bFZWbkhOSlFzTDNKMFZ2Wm9JWVVLcHJJaTlsV1JEdlBYb0l0elp0WUZwZ2dFNUFkUVZNcXdEWVlsdw?oc=5",
+      "published": "2026-12-14 18:00",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 5,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "제4차 유엔해양총회 운영 기본 틀 마련…정부, 개최 준비에 속도",
-      "display_title": "제4차 유엔해양총회 운영 기본 틀 마련…정부, 개최 준비에 속도",
-      "original_title": "제4차 유엔해양총회 운영 기본 틀 마련…정부, 개최 준비에 속도",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장",
+      "display_title": "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장",
+      "original_title": "ITE Appoints Former JR Freight Chairman Tadamasa Ishida as Executive Adviser to Expand IceBattery’s Cold Chain Worldwide - The Journal News | lohud.com",
       "summary": [
-        "해양수산부(장관 황종우)와 외교부(장관 조현)는 지난 9일(현지시각) 미국 뉴욕 유엔본부에서 열린 ‘제81차 유엔총회(UNGA81)’ 본회의에서 대한민국과 칠레가 공동으로 추진한 ‘제4차 유엔해양총...",
-        "이에 따라 공동 개최국과 유엔 사무국이 회원국과 다양한 이해관계자들과 함",
-        "정책·공공 관점에서 시사점을 점검할 필요가 있습니다."
+        "ITE가 아이스배터리 솔루션의 글로벌 콜드체인 확장을 위해 전 JR화물 회장 이시다 타다마사를 영입했습니다.",
+        "철도 물류 및 운송 베테랑의 전문성을 활용하여 온도 조절 물류 네트워크를 세계 시장으로 넓힐 계획입니다.",
+        "제약 및 신선식품 물류에서 핵심인 콜드체인 기술의 글로벌 비즈니스 확장을 가속화합니다."
       ],
-      "summary_text": "해양수산부(장관 황종우)와 외교부(장관 조현)는 지난 9일(현지시각) 미국 뉴욕 유엔본부에서 열린 ‘제81차 유엔총회(UNGA81)’ 본회의에서 대한민국과 칠레가 공동으로 추진한 ‘제4차 유엔해양총... 이에 따라 공동 개최국과 유엔 사무국이 회원국과 다양한 이해관계자들과 함 정책·공공 관점에서 시사점을 점검할 필요가 있습니다.",
-      "description": "해양수산부(장관 황종우)와 외교부(장관 조현)는 지난 9일(현지시각) 미국 뉴욕 유엔본부에서 열린 ‘제81차 유엔총회(UNGA81)’ 본회의에서 대한민국과 칠레가 공동으로 추진한 ‘제4차 유엔해양총회(UNOC4) 이행방식 결의안(Modalities Resolution)’이 표결 없이 컨센서스로 채택됐다고 밝혔다.지난해 대한민국과 칠레의 공동 개최가 확정된 데 이어 이번 결의안 채택으로 유엔해양총회의 목표와 주요 논의 방향, 준비 절차와 운영 방식이 구체화됐다. 이에 따라 공동 개최국과 유엔 사무국이 회원국과 다양한 이해관계자들과 함",
-      "category": "정책·공공",
-      "importance": 5,
-      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
-      "content_angle": "정책 변화 해설, 실무 대응 가이드, 업계 영향 분석 콘텐츠로 활용할 수 있습니다.",
+      "summary_text": "ITE가 아이스배터리 솔루션의 글로벌 콜드체인 확장을 위해 전 JR화물 회장 이시다 타다마사를 영입했습니다. 철도 물류 및 운송 베테랑의 전문성을 활용하여 온도 조절 물류 네트워크를 세계 시장으로 넓힐 계획입니다. 제약 및 신선식품 물류에서 핵심인 콜드체인 기술의 글로벌 비즈니스 확장을 가속화합니다.",
+      "description": "ITE가 '아이스배터리(IceBattery)'의 전 세계 콜드체인 시장 확장을 위해 이시다 타다마사 전 JR화물 회장을 총괄 고문으로 임명했습니다.",
+      "category": "창고·물류센터",
+      "importance": 7,
+      "reason": "콜드체인 기술과 철도·물류 베테랑 경영진의 결합은 고부가가치 물류 시장 진출 전략을 시사하기 때문입니다.",
+      "content_angle": "글로벌 콜드체인 시장 진화와 물류 전문 인재(시니어 경영진) 영입을 통한 해외 진출 전략을 다루는 콘텐츠에 적합합니다.",
       "keywords": [
-        "결의안",
-        "공동",
-        "대한민국과",
-        "운영"
+        "ITE",
+        "콜드체인",
+        "아이스배터리",
+        "물류전문가"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323978",
-      "published": "2026-12-11 18:07",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanFhMnB0bzluSm1Da3o1aWNHbV80NmY3VDRzYmV3TUEzcTVIY29XbTh2X1RjUW5DMTRRMkd1VkZmcXlyMUgxZHJaNEprV0I2b0E4SDdwOEhiNmFyeFZGMUJKTk5vaEhfMzlIRkpIYXRNZUl3NFhlVk9WYWJkb3lIT19jbDNEOUxmWFRGN3N2WWh6UXdHRExiSGZTYlA0c211b2EwOVl3TE92dFItYUdaT2R5aUNnWTZPcXdreHhKM2VVSnBiMWQxVEo1TUExYTNxS21GUFJuQkg3TmhnZkNvZ1VLNEhnbFltZ3A4aU9fSmdEY0JJdjY4OUJmeTF1QQ?oc=5",
+      "published": "2026-12-14 09:50",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     }
   ],
   "content_ideas": [
     {
       "rank": 1,
-      "topic": "스마트 항만 및 드라이 포트 사이버 보안 위협과 대응 전략",
-      "reason": "최근 야드 AI 및 철도-해상 연계 파이프라인을 겨냥한 원격 측정 해킹 위협이 대두되고 있으며, 국내에서도 항만 보안 훈련 세미나가 개최되는 등 물류 현장의 보안 중요성이 커지고 있어 실무자들의 높은 관심이 예상됩니다.",
-      "video_title": "야드 AI와 스마트 항만을 노린다? 급증하는 물류 테러·해킹 위협과 실무 보안 대책 총정리",
+      "topic": "피지컬 AI 항만과 스마트 물류의 최신 동향",
+      "reason": "여수광양항과 부산항의 혁신 사례를 통해 국내 항만 물류가 나아가는 디지털 전환 방향을 실무적 관점에서 파악하고, 우리 현장에 적용할 시사점을 얻을 수 있습니다.",
+      "video_title": "요즘 항만은 어떻게 바뀔까? 여수광양·부산항이 보여준 스마트 물류의 미래",
       "format": "해설형",
       "based_on_titles": [
-        "Dry Port Telemetry Under Attack: Securing CONCOR Logistics, Yard AI, and Rail-to-Sea Freight Pipelines + Video - Howl.Link",
-        "해양수산부, ‘전국 항만 합동 보안 훈련 세미나’ 개최"
+        "여수광양항만공사, 공공혁신 최우수상 수상 ('피지컬 AI 항만')",
+        "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상"
       ]
     },
     {
       "rank": 2,
-      "topic": "미 연준 금리 인상에 따른 2027년 글로벌 화물 수요 및 물류비 전망",
-      "reason": "기준금리 변동은 향후 해운 및 항공 운송 수요와 기업의 물류비용에 직결되는 핵심 이슈로, 수출입 기업 실무자들이 중장기 물류 예산 및 공급망 전략을 수립하는 데 직접적인 도움을 줄 수 있습니다.",
-      "video_title": "미 연준 금리 인상이 내년 물류비 폭탄으로? 2027년 해운·항공 화물 수요 대전망",
+      "topic": "글로벌 공급망 리스크와 K-푸드 콜드체인 대응 전략",
+      "reason": "미국 소상공인의 해운 공급망 타격 사례와 K-푸드 비관세장벽 대응 전략을 묶어, 수출 물류 및 콜드체인 분야에서 발생할 수 있는 리스크를 선제적으로 대비하는 방법을 제시합니다.",
+      "video_title": "해운 대란에 미국 소상공인 93% 타격? K-푸드 수출 물류가 살아남는 법",
       "format": "전망형",
       "based_on_titles": [
-        "Fed rate hike raises concerns about 2027 freight demand and logistics costs"
+        "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
+        "미국 소상공인의 93%, 해운 공급망 차질로 타격",
+        "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장"
       ]
     },
     {
       "rank": 3,
-      "topic": "국제 환경규제 강화에 따른 해운·조선업계 대응 방안 및 UN해양총회 시사점",
-      "reason": "해사 분야 환경정책 설명회 개최와 제4차 유엔해양총회 준비 등 글로벌 환경 규제와 해양 정책이 급변하고 있어, 친환경 선박 전환과 해운 물류망 변화에 대응해야 하는 업계 관계자들에게 필수적인 정보입니다.",
-      "video_title": "피할 수 없는 국제 환경규제! 해운·조선업계는 지금 어떻게 살아남고 있나?",
+      "topic": "철도 물류 베테랑 영입으로 본 글로벌 콜드체인 확장 전략",
+      "reason": "신선식품 및 제약 물류의 핵심인 콜드체인 시장에서 글로벌 기업이 철도 물류 전문가를 영입한 배경을 분석하여, 물류 센터 및 운송 기업 관계자들에게 새로운 비즈니스 인사이트를 제공합니다.",
+      "video_title": "철도왕을 영입한 콜드체인 스타트업? 신선식품·제약 물류의 새로운 판도",
       "format": "설명형",
       "based_on_titles": [
-        "한국해양교통안전공단, 해운·조선업계 국제 환경규제 대응 지원",
-        "제4차 유엔해양총회 운영 기본 틀 마련…정부, 개최 준비에 속도"
+        "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장"
       ]
     }
   ]
