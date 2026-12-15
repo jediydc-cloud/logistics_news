@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 18:47",
-  "analysis_date": "2026-12-14",
+  "generated_at": "2026-12-16 00:54",
+  "analysis_date": "2026-12-16",
   "project_overview": {
     "project_name": "국내외 물류 뉴스 자동 브리핑 및 콘텐츠 아이디어 도출 시스템",
     "purpose": "국내외 물류 뉴스를 자동 수집·정리해 대표가 빠르게 핵심 이슈를 파악하고 콘텐츠 기획에 활용할 수 있도록 돕는 시스템",
@@ -13,12 +13,12 @@
     "final_deliverable": "테오시스 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "국내 주요 항만 공사의 스마트 물류 혁신 수상과 함께 글로벌 공급망 불안정 및 콜드체인 확장 움직임이 주목되는 하루입니다. 항만 자동화와 디지털 전환이 가속화되는 한편, 해외에서는 공급망 차질이 여전히 영세 기업의 리스크로 작용하고 있습니다.",
-    "국내동향": "여수광양항만공사가 '피지컬 AI 항만' 실증으로 미래성장 최우수상을 수상했으며, 부산항만공사는 '올컨e' 앱과 전자인수도증 도입으로 물류 디지털 전환 우수상을 받았습니다. 또한 정부는 2030년 K-푸드 수출 210억 달러 달성을 위해 비관세장벽 대응 전략을 추진하며 콜드체인 및 통관 지원을 강화하고 있습니다.",
-    "해외동향": "미국 소상공인의 93%가 해운 공급망 차질로 경영상 타격을 입어 글로벌 물류 네트워크의 불안정이 여전히 리스크로 작용하고 있습니다. 한편 물류 기업 ITE는 전 JR화물 회장을 영입하여 제약 및 신선식품 중심의 콜드체인 글로벌 확장을 본격화하고 있습니다.",
-    "리스크포인트": "글로벌 해운 공급망의 혼란과 운송 지연이 비용 상승으로 이어져 시장 전반에 부담을 주고 있습니다. K-푸드 등 수출 확대 시 발생할 수 있는 해외 통관 및 비관세장벽 리스크에 대한 선제적 대비가 필요합니다.",
-    "기회포인트": "정부의 K-푸드 수출 지원 정책과 연계한 콜드체인 물류 시장 진출 기회가 확대되고 있습니다. 국내 항만들의 AI 및 디지털 전환 사례를 벤치마킹하여 자사 물류 현장의 자동화 수준을 높일 수 있습니다.",
-    "오늘의한줄": "항만 물류의 디지털·AI 전환 가속화와 함께, 글로벌 공급망 리스크 관리 및 콜드체인 역량 강화가 핵심 과제입니다."
+    "총평": "오늘은 국내외 물류 현장에서 정책, 기술, 운영 이슈가 함께 부각된 흐름입니다.",
+    "국내동향": "국내 뉴스는 항만 운영, 공공 정책, 현장 운영 효율화 이슈 중심으로 살펴볼 필요가 있습니다.",
+    "해외동향": "해외 뉴스는 공급망 기술 혁신과 글로벌 운송 체계 변화가 주요 흐름으로 보입니다.",
+    "리스크포인트": "운영 차질과 정책 변화 가능성은 실무 대응 관점에서 계속 점검할 필요가 있습니다.",
+    "기회포인트": "자동화·디지털 전환과 운영 혁신 사례는 향후 경쟁력 확보 기회로 이어질 수 있습니다.",
+    "오늘의한줄": "오늘은 운영 리스크와 기술 기회를 함께 읽어야 하는 날입니다."
   },
   "top_news": [
     {
@@ -26,65 +26,65 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "여수광양항만공사, 공공혁신 최우수상 수상 ('피지컬 AI 항만')",
-      "display_title": "여수광양항만공사, 공공혁신 최우수상 수상 ('피지컬 AI 항만')",
-      "original_title": "여수광양항만공사, 공공혁신 최우수상 수상",
+      "title": "HMM 참여 '프리미어 얼라이언스', 2027년 유럽·지중해 노선 개편",
+      "display_title": "HMM 참여 '프리미어 얼라이언스', 2027년 유럽·지중해 노선 개편",
+      "original_title": "HMM 참여 '프리미어 얼라이언스', 2027년 유럽·지중해 노선 개편",
       "summary": [
-        "여수광양항만이 '제2회 공공기관 혁신성과 경진대회' 미래성장 부문 최우수상을 받았습니다.",
-        "광양항 테스트베드를 활용한 '피지컬 AI 항만' 구축으로 첨단 항만 기술 실증을 선도하고 있습니다.",
-        "가상 환경과 실제 환경의 교차 검증을 통해 스마트 항만 기술의 신뢰성을 크게 높였습니다."
+        "HMM이 참여하는 글로벌 해운 동맹 프리미어 얼라이언스(Premier Alliance)가 2027년 4~5월부터 동서항로 서비스 네트워크를 개편한다.",
+        "수에즈 운하 통항 재개 가능성을 반영해 유럽·지중해 노선의 운송 효율성을 높이고 주요 항만 간 연결성을 강화한다는 계획이다.프리미어 얼라이언스는 15일 이 같은 내용을 담은 2027년 동서항로 서비...",
+        "이를 통해 운송 거리를 단축하고 주요 항만과 환적 거점을 효율적으로 연결해 서비스 경쟁력"
       ],
-      "summary_text": "여수광양항만이 '제2회 공공기관 혁신성과 경진대회' 미래성장 부문 최우수상을 받았습니다. 광양항 테스트베드를 활용한 '피지컬 AI 항만' 구축으로 첨단 항만 기술 실증을 선도하고 있습니다. 가상 환경과 실제 환경의 교차 검증을 통해 스마트 항만 기술의 신뢰성을 크게 높였습니다.",
-      "description": "여수광양항만공사가 AI 항만 신기술과 가상-실제 교차 검증 '피지컬 AI' 체계 구축 성과로 공공기관 혁신 최우수상을 수상했습니다.",
-      "category": "자동화·기술",
-      "importance": 9,
-      "reason": "항만 물류의 완전 자동화 및 AI 트윈(Twin) 기술 도입은 향후 물류 생산성을 결정짓는 핵심 투자 방향이기 때문입니다.",
-      "content_angle": "항만 물류의 미래인 피지컬 AI와 디지털 월드 모델 적용 사례를 소개하는 기술 혁신 콘텐츠로 최적입니다.",
+      "summary_text": "HMM이 참여하는 글로벌 해운 동맹 프리미어 얼라이언스(Premier Alliance)가 2027년 4~5월부터 동서항로 서비스 네트워크를 개편한다. 수에즈 운하 통항 재개 가능성을 반영해 유럽·지중해 노선의 운송 효율성을 높이고 주요 항만 간 연결성을 강화한다는 계획이다.프리미어 얼라이언스는 15일 이 같은 내용을 담은 2027년 동서항로 서비... 이를 통해 운송 거리를 단축하고 주요 항만과 환적 거점을 효율적으로 연결해 서비스 경쟁력",
+      "description": "HMM이 참여하는 글로벌 해운 동맹 프리미어 얼라이언스(Premier Alliance)가 2027년 4~5월부터 동서항로 서비스 네트워크를 개편한다. 수에즈 운하 통항 재개 가능성을 반영해 유럽·지중해 노선의 운송 효율성을 높이고 주요 항만 간 연결성을 강화한다는 계획이다.프리미어 얼라이언스는 15일 이 같은 내용을 담은 2027년 동서항로 서비스 네트워크 개편 계획을 발표했다.이번 개편의 핵심은 유럽·지중해 노선의 수에즈 운하 경유 추진이다. 이를 통해 운송 거리를 단축하고 주요 항만과 환적 거점을 효율적으로 연결해 서비스 경쟁력",
+      "category": "항만·해운",
+      "importance": 5,
+      "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
+      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
       "keywords": [
-        "여수광양항만공사",
-        "피지컬AI",
-        "스마트항만",
-        "AI항만기술"
+        "2027년",
+        "서비스",
+        "유럽",
+        "지중해"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323995",
-      "published": "2026-12-14 16:07",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324042",
+      "published": "2026-12-15 15:59",
       "quality": {
         "title_status": "원문한국어",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
+        "summary_status": "기본정리",
+        "analysis_status": "fallback"
       }
     },
     {
       "rank": 2,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상",
-      "display_title": "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상",
-      "original_title": "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border - The Manila Times",
+      "display_title": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border - The Manila Times",
+      "original_title": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border - The Manila Times",
       "summary": [
-        "부산항만공사가 한국행정학회 주최 공공기관 혁신경진대회에서 우수상을 수상했습니다.",
-        "스마트폰 앱 '올컨e'와 전자인수도증 도입을 통해 화물차 운전자들의 편의와 안전을 대폭 개선했습니다.",
-        "항만 물류 디지털 전환을 통한 공공 서비스 혁신 대표 사례로 주목받고 있습니다."
+        "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord...",
+        "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord...",
+        "항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
       ],
-      "summary_text": "부산항만공사가 한국행정학회 주최 공공기관 혁신경진대회에서 우수상을 수상했습니다. 스마트폰 앱 '올컨e'와 전자인수도증 도입을 통해 화물차 운전자들의 편의와 안전을 대폭 개선했습니다. 항만 물류 디지털 전환을 통한 공공 서비스 혁신 대표 사례로 주목받고 있습니다.",
-      "description": "부산항만공사가 스마트폰 앱 '올컨e'와 전자인수도증, 가상 게이트 도입 등 화물차 운전자 안전 및 편의 혁신 성과로 우수상을 받았습니다.",
-      "category": "자동화·기술",
-      "importance": 8,
-      "reason": "트럭킹 및 항만 게이트 물류 효율화와 운전자 안전 문제를 디지털 기술로 해결한 실효적 사례이기 때문입니다.",
-      "content_angle": "디지털 물류(전자인수도증, 가상게이트) 도입이 현장 작업자와 화물차 기사에게 주는 실질적 혜택을 분석하는 콘텐츠에 적합합니다.",
+      "summary_text": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord... Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord... 항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
+      "description": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border The Manila Times",
+      "category": "항공·운송",
+      "importance": 5,
+      "reason": "업계 흐름과 실무 대응 방향을 파악하는 데 참고 가치가 높은 이슈입니다.",
+      "content_angle": "오늘의 물류 브리프, 유튜브 해설, 실무 인사이트 정리 콘텐츠로 확장할 수 있습니다.",
       "keywords": [
-        "부산항만공사",
-        "올컨e",
-        "전자인수도증",
-        "물류디지털화"
+        "on",
+        "2026",
+        "2027",
+        "67"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324000",
-      "published": "2026-12-14 16:14",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ2VvSjJQdlhFUmpOcnRPb2FGLXR2TnVFMnNyTURncW04SHFZMjlJWkRnTDI1S2lZanY5Z0tvRWZMbFpRZ18tQnBBVDJKQ3c5MC1uLTFrdEEtLWRkTTdEX3A5c2tZUzlTLW9sbmJpMV9zYVdUMGRsU0ZzUlZ1YVA3eW5vR1VPSEgta19QSFZyUWZnSDc0MXgzV1l2LWo5XzVaU1dzVENuTzM4RjROZlhGT3l2Wm1QTTVBaHJFR1NRTm9iUUpmejlzMUpXaGFJUDdjdmk4VmpCYTV5UEtpWEhreVk2WGtGSFB3em9Zc08tazAxY3RHRFI5bXJxVDZENXcwMFFiRUlybUVGR0tpX0RWcnVB0gGXAkFVX3lxTE5lZGRLajZFMk40WVBOdjdSNG5EelhuOFNiTm5GeklXNUFnNlBzQjBwNmlubV90SzgxUDFyMW04c0xWTWlmZ1p0QjUtYXAzbFhqX1o1VmJ1bF9nUF9FbzIyV0hXUW9Qaml0b1lMaTdOMnhMaS1kcVBJVmFXamlrWThPQ1RfcU9velVtZml4dmNDWTZHMnppRkhKaFB4eC1oX3hUVlg3MDVOMldIX3JKSkgzX01aNzJhWmRDOTJRSWRuZzM0MGRDRURpSWNSclVJbHU5bkV4TnNGbGlMRi1abzduLVdHa1l6ME1xaGRVN2txYkpxSFRZVk1QSTdINVZubEY0bkN1WkJla1YxWjlXM0t1WHEtNVgxVQ?oc=5",
+      "published": "2026-12-15 23:29",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
+        "title_status": "원문표시",
+        "summary_status": "기본정리",
+        "analysis_status": "fallback"
       }
     },
     {
@@ -92,65 +92,65 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
-      "display_title": "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
-      "original_title": "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
+      "title": "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서",
+      "display_title": "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서",
+      "original_title": "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서",
       "summary": [
-        "식약처 등 관계부처가 합동으로 K-푸드 비관세장벽 대응 전략을 수립했습니다.",
-        "2030년 K-푸드 수출 210억 달러 달성을 위해 수출국의 규제 장벽을 넘는 체계적 지원을 추진합니다.",
-        "글로벌 물류 및 콜드체인 확대 과정에서 통관·규제 리스크를 선제적으로 관리하는 기반이 됩니다."
+        "디지털 포워더 포트로직스가 중소벤처기업부의 ‘2026 글로벌 팁스(일반형)’ 사업에 선정돼 향후 4년간 50억 원의 정부 출연금을 지원받는다.포트로직스는 이번 과제를 통해 수출 중소기업의 무역금융...",
+        "선사와 터미널 등 화물을 직접 취급하는 기관들의 물류 기록을 교차 검증해 실제 거래 여부를 확인하고, 이를 금융기관의 심사와 대금 결제에 활용하는 것이 핵심이다.총사업비 66억7,000만 원 규모로...",
+        "항만·해운 관점에서 시사점을 점검할 필요가 있습니다."
       ],
-      "summary_text": "식약처 등 관계부처가 합동으로 K-푸드 비관세장벽 대응 전략을 수립했습니다. 2030년 K-푸드 수출 210억 달러 달성을 위해 수출국의 규제 장벽을 넘는 체계적 지원을 추진합니다. 글로벌 물류 및 콜드체인 확대 과정에서 통관·규제 리스크를 선제적으로 관리하는 기반이 됩니다.",
-      "description": "정부가 관계부처 합동으로 'K-푸드 비관세장벽 대응 전략'을 마련하여 2030년 수출 목표 달성을 위한 규제 대응 역량을 강화합니다.",
-      "category": "정책·공공",
-      "importance": 8,
-      "reason": "식품 및 소비재 수출입 물류를 영위하는 기업에게 비관세장벽과 규제 대응은 물동량과 직결되는 핵심 변수이기 때문입니다.",
-      "content_angle": "K-푸드 글로벌 확장에 따른 콜드체인 물류 및 수출입 규제 대응 전략을 다루는 비즈니스 인사이트로 활용할 수 있습니다.",
+      "summary_text": "디지털 포워더 포트로직스가 중소벤처기업부의 ‘2026 글로벌 팁스(일반형)’ 사업에 선정돼 향후 4년간 50억 원의 정부 출연금을 지원받는다.포트로직스는 이번 과제를 통해 수출 중소기업의 무역금융... 선사와 터미널 등 화물을 직접 취급하는 기관들의 물류 기록을 교차 검증해 실제 거래 여부를 확인하고, 이를 금융기관의 심사와 대금 결제에 활용하는 것이 핵심이다.총사업비 66억7,000만 원 규모로... 항만·해운 관점에서 시사점을 점검할 필요가 있습니다.",
+      "description": "디지털 포워더 포트로직스가 중소벤처기업부의 ‘2026 글로벌 팁스(일반형)’ 사업에 선정돼 향후 4년간 50억 원의 정부 출연금을 지원받는다.포트로직스는 이번 과제를 통해 수출 중소기업의 무역금융 심사 과정에서 거래 실체를 검증할 수 있는 기술을 개발할 계획이다. 선사와 터미널 등 화물을 직접 취급하는 기관들의 물류 기록을 교차 검증해 실제 거래 여부를 확인하고, 이를 금융기관의 심사와 대금 결제에 활용하는 것이 핵심이다.총사업비 66억7,000만 원 규모로 추진되는 이번 연구는 2030년 10월까지 진행되며, KAIST 연구진이",
+      "category": "항만·해운",
+      "importance": 5,
+      "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
+      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
       "keywords": [
-        "K-푸드",
-        "비관세장벽",
-        "수출물류",
-        "규제대응"
+        "거래",
+        "무역금융",
+        "000만",
+        "10월까지"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324002",
-      "published": "2026-12-14 16:12",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324039",
+      "published": "2026-12-15 12:31",
       "quality": {
         "title_status": "원문한국어",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
+        "summary_status": "기본정리",
+        "analysis_status": "fallback"
       }
     },
     {
       "rank": 4,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "미국 소상공인의 93%, 해운 공급망 차질로 타격",
-      "display_title": "미국 소상공인의 93%, 해운 공급망 차질로 타격",
-      "original_title": "93% of US small businesses negatively affected by shipping disruption, report finds - Logistics Manager",
+      "region": "국내",
+      "classification": "국내",
+      "source": "물류신문",
+      "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
+      "display_title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
+      "original_title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
       "summary": [
-        "미국 소상공인의 93%가 해운 공급망 혼란으로 인해 경영상 타격을 입었습니다.",
-        "글로벌 물류 네트워크의 불안정이 대기업뿐만 아니라 영세 기업의 생존까지 위협하고 있습니다.",
-        "운송 지연과 비용 상승이 최종 소비재 시장 전반의 비용 부담으로 전가되고 있음을 보여줍니다."
+        "중동 지역 분쟁과 주요국 간 관세 갈등이 이어지고 있음에도 불구하고, 글로벌 무역량은 예상보다 강한 회복력을 보여주고 있어 주목된다.",
+        "국제 공급망이 지정학적 충격에 적응하면서 세계 컨테이너 물동량은 사상 최고 수준을 기록한 것으로 나타났다.최근 컨테이너 무역 통계(CTS)에 따르면 2026년 10월 글로벌 컨테이너 물동량은 1,7...",
+        "이는 전년 대비 5.5% 증가한 수치로, 기존 최고 기록이었던 2025년 8월보다도 약 6% 늘어난 수준이다.특히 올해 글로벌 물류시장은 호르무즈 해협 위기와 중동 지역 지정학적 긴"
       ],
-      "summary_text": "미국 소상공인의 93%가 해운 공급망 혼란으로 인해 경영상 타격을 입었습니다. 글로벌 물류 네트워크의 불안정이 대기업뿐만 아니라 영세 기업의 생존까지 위협하고 있습니다. 운송 지연과 비용 상승이 최종 소비재 시장 전반의 비용 부담으로 전가되고 있음을 보여줍니다.",
-      "description": "최신 보고서에 따르면 미국 소상공인의 93%가 최근 해운 및 물류 공급망 차질로 인해 부정적인 영향을 받은 것으로 나타났습니다.",
+      "summary_text": "중동 지역 분쟁과 주요국 간 관세 갈등이 이어지고 있음에도 불구하고, 글로벌 무역량은 예상보다 강한 회복력을 보여주고 있어 주목된다. 국제 공급망이 지정학적 충격에 적응하면서 세계 컨테이너 물동량은 사상 최고 수준을 기록한 것으로 나타났다.최근 컨테이너 무역 통계(CTS)에 따르면 2026년 10월 글로벌 컨테이너 물동량은 1,7... 이는 전년 대비 5.5% 증가한 수치로, 기존 최고 기록이었던 2025년 8월보다도 약 6% 늘어난 수준이다.특히 올해 글로벌 물류시장은 호르무즈 해협 위기와 중동 지역 지정학적 긴",
+      "description": "중동 지역 분쟁과 주요국 간 관세 갈등이 이어지고 있음에도 불구하고, 글로벌 무역량은 예상보다 강한 회복력을 보여주고 있어 주목된다. 국제 공급망이 지정학적 충격에 적응하면서 세계 컨테이너 물동량은 사상 최고 수준을 기록한 것으로 나타났다.최근 컨테이너 무역 통계(CTS)에 따르면 2026년 10월 글로벌 컨테이너 물동량은 1,789만TEU를 기록했다. 이는 전년 대비 5.5% 증가한 수치로, 기존 최고 기록이었던 2025년 8월보다도 약 6% 늘어난 수준이다.특히 올해 글로벌 물류시장은 호르무즈 해협 위기와 중동 지역 지정학적 긴",
       "category": "항만·해운",
-      "importance": 7,
-      "reason": "글로벌 해상 운송 불안정이 실물 경제와 소상공인 생태계에 미치는 파급력을 보여주는 지표이기 때문입니다.",
-      "content_angle": "글로벌 해운 물류 차질이 실물 경제와 중소 이커머스/유통업계에 미치는 연쇄 충격을 경고하는 인사이트로 활용할 수 있습니다.",
+      "importance": 5,
+      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
+      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
       "keywords": [
-        "공급망차질",
-        "해운위기",
-        "미국소상공인",
-        "물류비용"
+        "글로벌",
+        "컨테이너",
+        "무역",
+        "물동량은"
       ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2I4MS1KQnFOalFaRVQzZ01kMXJERDBWTDN3SzN5d0tYVzc4S0V0b2E1eE84ZTBPTjAzYzA1ZGFHMTM3LU94SWl2YVFXUVQwcHFRX1pSZk5mdXM5cjk4NnYtR0VOalRlXzFsX2EtOVFMQXpoSDRKYmVwd2F6bFZWbkhOSlFzTDNKMFZ2Wm9JWVVLcHJJaTlsV1JEdlBYb0l0elp0WUZwZ2dFNUFkUVZNcXdEWVlsdw?oc=5",
-      "published": "2026-12-14 18:00",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324038",
+      "published": "2026-12-15 11:19",
       "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
+        "title_status": "원문한국어",
+        "summary_status": "기본정리",
+        "analysis_status": "fallback"
       }
     },
     {
@@ -158,67 +158,64 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장",
-      "display_title": "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장",
-      "original_title": "ITE Appoints Former JR Freight Chairman Tadamasa Ishida as Executive Adviser to Expand IceBattery’s Cold Chain Worldwide - The Journal News | lohud.com",
+      "title": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
+      "display_title": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
+      "original_title": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
       "summary": [
-        "ITE가 아이스배터리 솔루션의 글로벌 콜드체인 확장을 위해 전 JR화물 회장 이시다 타다마사를 영입했습니다.",
-        "철도 물류 및 운송 베테랑의 전문성을 활용하여 온도 조절 물류 네트워크를 세계 시장으로 넓힐 계획입니다.",
-        "제약 및 신선식품 물류에서 핵심인 콜드체인 기술의 글로벌 비즈니스 확장을 가속화합니다."
+        "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
+        "Shipping and Logistics for 2027, Ranked by UBS Investing.com",
+        "항만·해운 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
       ],
-      "summary_text": "ITE가 아이스배터리 솔루션의 글로벌 콜드체인 확장을 위해 전 JR화물 회장 이시다 타다마사를 영입했습니다. 철도 물류 및 운송 베테랑의 전문성을 활용하여 온도 조절 물류 네트워크를 세계 시장으로 넓힐 계획입니다. 제약 및 신선식품 물류에서 핵심인 콜드체인 기술의 글로벌 비즈니스 확장을 가속화합니다.",
-      "description": "ITE가 '아이스배터리(IceBattery)'의 전 세계 콜드체인 시장 확장을 위해 이시다 타다마사 전 JR화물 회장을 총괄 고문으로 임명했습니다.",
-      "category": "창고·물류센터",
-      "importance": 7,
-      "reason": "콜드체인 기술과 철도·물류 베테랑 경영진의 결합은 고부가가치 물류 시장 진출 전략을 시사하기 때문입니다.",
-      "content_angle": "글로벌 콜드체인 시장 진화와 물류 전문 인재(시니어 경영진) 영입을 통한 해외 진출 전략을 다루는 콘텐츠에 적합합니다.",
+      "summary_text": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com Shipping and Logistics for 2027, Ranked by UBS Investing.com 항만·해운 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
+      "description": "Shipping and Logistics for 2027, Ranked by UBS Investing.com",
+      "category": "항만·해운",
+      "importance": 5,
+      "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
+      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
       "keywords": [
-        "ITE",
-        "콜드체인",
-        "아이스배터리",
-        "물류전문가"
+        "2027",
+        "by",
+        "com",
+        "investing"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanFhMnB0bzluSm1Da3o1aWNHbV80NmY3VDRzYmV3TUEzcTVIY29XbTh2X1RjUW5DMTRRMkd1VkZmcXlyMUgxZHJaNEprV0I2b0E4SDdwOEhiNmFyeFZGMUJKTk5vaEhfMzlIRkpIYXRNZUl3NFhlVk9WYWJkb3lIT19jbDNEOUxmWFRGN3N2WWh6UXdHRExiSGZTYlA0c211b2EwOVl3TE92dFItYUdaT2R5aUNnWTZPcXdreHhKM2VVSnBiMWQxVEo1TUExYTNxS21GUFJuQkg3TmhnZkNvZ1VLNEhnbFltZ3A4aU9fSmdEY0JJdjY4OUJmeTF1QQ?oc=5",
-      "published": "2026-12-14 09:50",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPempwWTJ5QmpzbkZGbDdJOGJIbWJuSDlNd2d1SHlEVC0xTjV6VkpfdzBFdlpUd0gweC02N1N6Zm1YeklzLWtfY2t6OUhBU0FjeUNNRnoxN19Zd1cyeS1CUkNSNmdLYmtsdGZBcVdJZ0ZtSkdtNHR3OGg1OGpUY1lubzNsd0JiQ2Znd1lRaF9wclF3ZGFmbTRVX3NHdmNSOVZkQlBWWA?oc=5",
+      "published": "2026-12-16 00:10",
       "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
+        "title_status": "원문표시",
+        "summary_status": "기본정리",
+        "analysis_status": "fallback"
       }
     }
   ],
   "content_ideas": [
     {
       "rank": 1,
-      "topic": "피지컬 AI 항만과 스마트 물류의 최신 동향",
-      "reason": "여수광양항과 부산항의 혁신 사례를 통해 국내 항만 물류가 나아가는 디지털 전환 방향을 실무적 관점에서 파악하고, 우리 현장에 적용할 시사점을 얻을 수 있습니다.",
-      "video_title": "요즘 항만은 어떻게 바뀔까? 여수광양·부산항이 보여준 스마트 물류의 미래",
-      "format": "해설형",
+      "topic": "2027년 HMM 해운 동맹 노선 개편과 수에즈 운하 재개 전망",
+      "reason": "수에즈 운하 통항 재개 가능성과 맞물려 2027년에 예정된 유럽·지중해 노선 개편은 수출입 화주들과 물류 기업의 운임 및 스케줄 전략에 직접적인 영향을 미치므로 선제적인 대비책을 제시할 필요가 있습니다.",
+      "video_title": "[물류특강] 2027년 HMM 프리미어 얼라이언스 노선 개편! 수에즈 운하 재개 대비 해운 전략 완벽 해설",
+      "format": "전망형",
       "based_on_titles": [
-        "여수광양항만공사, 공공혁신 최우수상 수상 ('피지컬 AI 항만')",
-        "부산항만공사, 공공기관 혁신성과 경진대회 우수상 수상"
+        "HMM 참여 '프리미er 얼라이언스', 2027년 유럽·지중해 노선 개편"
       ]
     },
     {
       "rank": 2,
-      "topic": "글로벌 공급망 리스크와 K-푸드 콜드체인 대응 전략",
-      "reason": "미국 소상공인의 해운 공급망 타격 사례와 K-푸드 비관세장벽 대응 전략을 묶어, 수출 물류 및 콜드체인 분야에서 발생할 수 있는 리스크를 선제적으로 대비하는 방법을 제시합니다.",
-      "video_title": "해운 대란에 미국 소상공인 93% 타격? K-푸드 수출 물류가 살아남는 법",
-      "format": "전망형",
+      "topic": "지정학적 리스크 속 역대 최고치를 기록한 글로벌 무역 물동량 분석",
+      "reason": "전쟁과 관세 갈등이라는 악재 속에서도 글로벌 컨테이너 물동량이 사상 최고치를 경신한 원인을 분석함으로써, 실무자들이 현재의 공급망 회복력과 향후 시장 상황을 객관적으로 파악할 수 있도록 돕습니다.",
+      "video_title": "전쟁과 관세 폭탄인데 물동량 역대 최고? 2026 글로벌 공급망의 비밀과 실무 대응법",
+      "format": "해설형",
       "based_on_titles": [
-        "정부, K-푸드 수출 비관세장벽 대응 전략 추진",
-        "미국 소상공인의 93%, 해운 공급망 차질로 타격",
-        "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장"
+        "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록"
       ]
     },
     {
       "rank": 3,
-      "topic": "철도 물류 베테랑 영입으로 본 글로벌 콜드체인 확장 전략",
-      "reason": "신선식품 및 제약 물류의 핵심인 콜드체인 시장에서 글로벌 기업이 철도 물류 전문가를 영입한 배경을 분석하여, 물류 센터 및 운송 기업 관계자들에게 새로운 비즈니스 인사이트를 제공합니다.",
-      "video_title": "철도왕을 영입한 콜드체인 스타트업? 신선식품·제약 물류의 새로운 판도",
+      "topic": "국제물류 기록 기반 무역금융 검증 기술 도입과 중소 수출입 기업 영향",
+      "reason": "물류 데이터 교차 검증을 통한 무역금융 기술 개발은 중소 수출입 기업의 자금 조달 방식에 큰 변화를 가져올 수 있으므로, 디지털 포워딩 트렌드와 금융 혜택을 실무자 관점에서 알기 쉽게 비교·설명해야 합니다.",
+      "video_title": "[물류IT] 물류 데이터로 대출이 된다고? 포트로직스 무역금융 검증 기술이 바꿀 수출입 시장",
       "format": "설명형",
       "based_on_titles": [
-        "ITE, 전 JR화물 회장 이시다 타다마사 영입… 콜드체인 글로벌 확장"
+        "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서"
       ]
     }
   ]
