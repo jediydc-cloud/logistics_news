@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:54",
+  "generated_at": "2026-12-16 18:41",
   "analysis_date": "2026-12-16",
   "project_overview": {
     "project_name": "국내외 물류 뉴스 자동 브리핑 및 콘텐츠 아이디어 도출 시스템",
@@ -13,12 +13,12 @@
     "final_deliverable": "테오시스 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "오늘은 국내외 물류 현장에서 정책, 기술, 운영 이슈가 함께 부각된 흐름입니다.",
-    "국내동향": "국내 뉴스는 항만 운영, 공공 정책, 현장 운영 효율화 이슈 중심으로 살펴볼 필요가 있습니다.",
-    "해외동향": "해외 뉴스는 공급망 기술 혁신과 글로벌 운송 체계 변화가 주요 흐름으로 보입니다.",
-    "리스크포인트": "운영 차질과 정책 변화 가능성은 실무 대응 관점에서 계속 점검할 필요가 있습니다.",
-    "기회포인트": "자동화·디지털 전환과 운영 혁신 사례는 향후 경쟁력 확보 기회로 이어질 수 있습니다.",
-    "오늘의한줄": "오늘은 운영 리스크와 기술 기회를 함께 읽어야 하는 날입니다."
+    "총평": "금일 물류 시장은 관세청의 수출 지원 정책과 항만 분야의 AI 기술 도입, 그리고 해외 화물 지표 상승 등 디지털 전환과 물동량 변화가 주요 화두입니다. 국내외 정책 및 기술 변화에 선제적으로 대응할 필요가 있습니다.",
+    "국내동향": "관세청이 수출기업 애로 해소 우수사례 12편을 선정하며 지원책을 강화하고 있습니다. 또한 여수광양항만공사가 AI 특화 직렬을 신설하고 AI 인스펙터를 도입하는 등 항만 물류 현장의 디지털 전환과 전문 인재 확보가 가속화되고 있습니다.",
+    "해외동향": "11월 캐스 화물 지수(Cass Freight Index)에서 화물 출하량과 지출이 전년 대비 각각 6.9% 증가하며 강세를 보였습니다. 아울러 수입 물량 증가와 가용 용량(Capacity) 타이트 현상으로 인해 트럭 화물 스팟 운임이 상승 압박을 받고 있습니다.",
+    "리스크포인트": "해외 시장에서 수입 물량 증가와 운송 용량 부족으로 인해 트럭 화물 스팟 운임이 상승하고 있어 운송 비용 관리의 중요성이 커졌습니다. 철저한 비용 분석과 대응 전략 마련이 요구됩니다.",
+    "기회포인트": "관세청의 수출입 기업 지원 사례 확산과 공공부문의 데이터 품질 관리 향상은 관련 기업들의 행정 효율성 제고에 기여할 것입니다. 또한 항만 및 물류 분야의 AI 도입 흐름에 맞춰 내부 운영 효율화를 검토할 기회입니다.",
+    "오늘의한줄": "운송 비용 압박과 디지털 전환 가속화에 맞춰 현장 효율성과 비용 관리를 철저히 점검해야 합니다."
   },
   "top_news": [
     {
@@ -26,28 +26,28 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "HMM 참여 '프리미어 얼라이언스', 2027년 유럽·지중해 노선 개편",
-      "display_title": "HMM 참여 '프리미어 얼라이언스', 2027년 유럽·지중해 노선 개편",
-      "original_title": "HMM 참여 '프리미어 얼라이언스', 2027년 유럽·지중해 노선 개편",
+      "title": "관세청, 수출기업 애로 해소 우수사례 12편 선정",
+      "display_title": "관세청, 수출기업 애로 해소 우수사례 12편 선정",
+      "original_title": "관세청, 수출기업 애로 해소 우수사례 12편 선정",
       "summary": [
-        "HMM이 참여하는 글로벌 해운 동맹 프리미어 얼라이언스(Premier Alliance)가 2027년 4~5월부터 동서항로 서비스 네트워크를 개편한다.",
-        "수에즈 운하 통항 재개 가능성을 반영해 유럽·지중해 노선의 운송 효율성을 높이고 주요 항만 간 연결성을 강화한다는 계획이다.프리미어 얼라이언스는 15일 이 같은 내용을 담은 2027년 동서항로 서비...",
-        "이를 통해 운송 거리를 단축하고 주요 항만과 환적 거점을 효율적으로 연결해 서비스 경쟁력"
+        "관세청, 수출기업 애로 해소 우수사례 12편 선정",
+        "관세청은 지난 14일 서울본부세관에서 수출입기업 관계자, 관세사, 유관기관 관계자 등 150여 명이 참석한 가운데 ‘2026년 수출기업 지원 우수사례 발표대회’를 개최하고 총 12편의 우수사례를 선...",
+        "정책·공공 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
       ],
-      "summary_text": "HMM이 참여하는 글로벌 해운 동맹 프리미어 얼라이언스(Premier Alliance)가 2027년 4~5월부터 동서항로 서비스 네트워크를 개편한다. 수에즈 운하 통항 재개 가능성을 반영해 유럽·지중해 노선의 운송 효율성을 높이고 주요 항만 간 연결성을 강화한다는 계획이다.프리미어 얼라이언스는 15일 이 같은 내용을 담은 2027년 동서항로 서비... 이를 통해 운송 거리를 단축하고 주요 항만과 환적 거점을 효율적으로 연결해 서비스 경쟁력",
-      "description": "HMM이 참여하는 글로벌 해운 동맹 프리미어 얼라이언스(Premier Alliance)가 2027년 4~5월부터 동서항로 서비스 네트워크를 개편한다. 수에즈 운하 통항 재개 가능성을 반영해 유럽·지중해 노선의 운송 효율성을 높이고 주요 항만 간 연결성을 강화한다는 계획이다.프리미어 얼라이언스는 15일 이 같은 내용을 담은 2027년 동서항로 서비스 네트워크 개편 계획을 발표했다.이번 개편의 핵심은 유럽·지중해 노선의 수에즈 운하 경유 추진이다. 이를 통해 운송 거리를 단축하고 주요 항만과 환적 거점을 효율적으로 연결해 서비스 경쟁력",
-      "category": "항만·해운",
+      "summary_text": "관세청, 수출기업 애로 해소 우수사례 12편 선정 관세청은 지난 14일 서울본부세관에서 수출입기업 관계자, 관세사, 유관기관 관계자 등 150여 명이 참석한 가운데 ‘2026년 수출기업 지원 우수사례 발표대회’를 개최하고 총 12편의 우수사례를 선... 정책·공공 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
+      "description": "관세청은 지난 14일 서울본부세관에서 수출입기업 관계자, 관세사, 유관기관 관계자 등 150여 명이 참석한 가운데 ‘2026년 수출기업 지원 우수사례 발표대회’를 개최하고 총 12편의 우수사례를 선정해 시상했다.이번 발표대회는 전국 세관이 기업 현장에서 발굴한 수출 애로 해소 성과를 공유하고 우수사례를 확산함으로써 더 많은 기업이 관세청의 지원 정책을 활용해 실질적인 수출 성과를 창출할 수 있도록 마련됐다.특히 최근 미국의 관세정책 변화와 유럽연합(EU)의 탄소국경조정제도(CBAM) 등 주요국의 통상·환경 정책 변화로 우리 기업의",
+      "category": "정책·공공",
       "importance": 5,
-      "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
-      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
+      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
+      "content_angle": "정책 변화 해설, 실무 대응 가이드, 업계 영향 분석 콘텐츠로 활용할 수 있습니다.",
       "keywords": [
-        "2027년",
-        "서비스",
-        "유럽",
-        "지중해"
+        "관계자",
+        "성과를",
+        "수출",
+        "수출기업"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324042",
-      "published": "2026-12-15 15:59",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324083",
+      "published": "2026-12-16 17:16",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "기본정리",
@@ -56,33 +56,33 @@
     },
     {
       "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border - The Manila Times",
-      "display_title": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border - The Manila Times",
-      "original_title": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border - The Manila Times",
+      "region": "국내",
+      "classification": "국내",
+      "source": "물류신문",
+      "title": "한국해양교통안전공단, 해양교통 데이터 품질관리 역량 인정받아",
+      "display_title": "한국해양교통안전공단, 해양교통 데이터 품질관리 역량 인정받아",
+      "original_title": "한국해양교통안전공단, 해양교통 데이터 품질관리 역량 인정받아",
       "summary": [
-        "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord...",
-        "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord...",
-        "항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "한국해양교통안전공단(KOMSA)은 행정안전부가 주관하는 ‘2026년 공공데이터 품질인증’에서 3년 연속 최고등급인 ‘최우수’를 받았다고 16일 밝혔다.",
+        "공공데이터 품질인증은 행정안전부가 공공기관의 데이터 품질관리 체계와 보유 데이터베이스(DB)의 품질 수준을 종합적으로 심사해 우수기관을 인증하는 제도다.행정안전부는 올해 인공지능(AI) 활용을 위한...",
+        "자동화·기술 관점에서 시사점을 점검할 필요가 있습니다."
       ],
-      "summary_text": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord... Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Bord... 항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "Circle Logistics on Pace for 67% Revenue Growth in 2026, Sets 2027 Focus on Specialized Freight and Cross-Border The Manila Times",
-      "category": "항공·운송",
+      "summary_text": "한국해양교통안전공단(KOMSA)은 행정안전부가 주관하는 ‘2026년 공공데이터 품질인증’에서 3년 연속 최고등급인 ‘최우수’를 받았다고 16일 밝혔다. 공공데이터 품질인증은 행정안전부가 공공기관의 데이터 품질관리 체계와 보유 데이터베이스(DB)의 품질 수준을 종합적으로 심사해 우수기관을 인증하는 제도다.행정안전부는 올해 인공지능(AI) 활용을 위한... 자동화·기술 관점에서 시사점을 점검할 필요가 있습니다.",
+      "description": "한국해양교통안전공단(KOMSA)은 행정안전부가 주관하는 ‘2026년 공공데이터 품질인증’에서 3년 연속 최고등급인 ‘최우수’를 받았다고 16일 밝혔다. 공공데이터 품질인증은 행정안전부가 공공기관의 데이터 품질관리 체계와 보유 데이터베이스(DB)의 품질 수준을 종합적으로 심사해 우수기관을 인증하는 제도다.행정안전부는 올해 인공지능(AI) 활용을 위한 데이터 개방을 촉진하고자 공공데이터포털에 공개된 파일데이터의 메타데이터(설명, 관련 법령, 키워드 등) 관리에 관한 평가 기준을 신설했다.한국해양교통안전공단은 중장기 데이터 품질관리 계획",
+      "category": "자동화·기술",
       "importance": 5,
-      "reason": "업계 흐름과 실무 대응 방향을 파악하는 데 참고 가치가 높은 이슈입니다.",
-      "content_angle": "오늘의 물류 브리프, 유튜브 해설, 실무 인사이트 정리 콘텐츠로 확장할 수 있습니다.",
+      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
+      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
       "keywords": [
-        "on",
-        "2026",
-        "2027",
-        "67"
+        "데이터",
+        "품질관리",
+        "공공데이터",
+        "한국해양교통안전공단"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ2VvSjJQdlhFUmpOcnRPb2FGLXR2TnVFMnNyTURncW04SHFZMjlJWkRnTDI1S2lZanY5Z0tvRWZMbFpRZ18tQnBBVDJKQ3c5MC1uLTFrdEEtLWRkTTdEX3A5c2tZUzlTLW9sbmJpMV9zYVdUMGRsU0ZzUlZ1YVA3eW5vR1VPSEgta19QSFZyUWZnSDc0MXgzV1l2LWo5XzVaU1dzVENuTzM4RjROZlhGT3l2Wm1QTTVBaHJFR1NRTm9iUUpmejlzMUpXaGFJUDdjdmk4VmpCYTV5UEtpWEhreVk2WGtGSFB3em9Zc08tazAxY3RHRFI5bXJxVDZENXcwMFFiRUlybUVGR0tpX0RWcnVB0gGXAkFVX3lxTE5lZGRLajZFMk40WVBOdjdSNG5EelhuOFNiTm5GeklXNUFnNlBzQjBwNmlubV90SzgxUDFyMW04c0xWTWlmZ1p0QjUtYXAzbFhqX1o1VmJ1bF9nUF9FbzIyV0hXUW9Qaml0b1lMaTdOMnhMaS1kcVBJVmFXamlrWThPQ1RfcU9velVtZml4dmNDWTZHMnppRkhKaFB4eC1oX3hUVlg3MDVOMldIX3JKSkgzX01aNzJhWmRDOTJRSWRuZzM0MGRDRURpSWNSclVJbHU5bkV4TnNGbGlMRi1abzduLVdHa1l6ME1xaGRVN2txYkpxSFRZVk1QSTdINVZubEY0bkN1WkJla1YxWjlXM0t1WHEtNVgxVQ?oc=5",
-      "published": "2026-12-15 23:29",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324094",
+      "published": "2026-12-16 18:32",
       "quality": {
-        "title_status": "원문표시",
+        "title_status": "원문한국어",
         "summary_status": "기본정리",
         "analysis_status": "fallback"
       }
@@ -92,28 +92,28 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서",
-      "display_title": "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서",
-      "original_title": "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서",
+      "title": "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성",
+      "display_title": "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성",
+      "original_title": "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성",
       "summary": [
-        "디지털 포워더 포트로직스가 중소벤처기업부의 ‘2026 글로벌 팁스(일반형)’ 사업에 선정돼 향후 4년간 50억 원의 정부 출연금을 지원받는다.포트로직스는 이번 과제를 통해 수출 중소기업의 무역금융...",
-        "선사와 터미널 등 화물을 직접 취급하는 기관들의 물류 기록을 교차 검증해 실제 거래 여부를 확인하고, 이를 금융기관의 심사와 대금 결제에 활용하는 것이 핵심이다.총사업비 66억7,000만 원 규모로...",
-        "항만·해운 관점에서 시사점을 점검할 필요가 있습니다."
+        "여수광양항만공사(YGPA, 사장 최관호)는 지난 14일 2026년도 신규직원과 체험형 청년인턴 채용 최종 합격자 17명을 발표했다고 밝혔다.이번 채용에서는 일반직 8명과 무기계약직 2명까지 직원 1...",
+        "특히 사무(AI), 기술(기계·AI) 등 AI 특화 직렬을 새롭게 도입해 항만산업의 디지털 전환에 대응할 전문인재 확보에 나섰다.여수광양항만공사는 이번 채용에서 블라인드 채용과 직무능력 중심 평가를...",
+        "자동화·기술 관점에서 시사점을 점검할 필요가 있습니다."
       ],
-      "summary_text": "디지털 포워더 포트로직스가 중소벤처기업부의 ‘2026 글로벌 팁스(일반형)’ 사업에 선정돼 향후 4년간 50억 원의 정부 출연금을 지원받는다.포트로직스는 이번 과제를 통해 수출 중소기업의 무역금융... 선사와 터미널 등 화물을 직접 취급하는 기관들의 물류 기록을 교차 검증해 실제 거래 여부를 확인하고, 이를 금융기관의 심사와 대금 결제에 활용하는 것이 핵심이다.총사업비 66억7,000만 원 규모로... 항만·해운 관점에서 시사점을 점검할 필요가 있습니다.",
-      "description": "디지털 포워더 포트로직스가 중소벤처기업부의 ‘2026 글로벌 팁스(일반형)’ 사업에 선정돼 향후 4년간 50억 원의 정부 출연금을 지원받는다.포트로직스는 이번 과제를 통해 수출 중소기업의 무역금융 심사 과정에서 거래 실체를 검증할 수 있는 기술을 개발할 계획이다. 선사와 터미널 등 화물을 직접 취급하는 기관들의 물류 기록을 교차 검증해 실제 거래 여부를 확인하고, 이를 금융기관의 심사와 대금 결제에 활용하는 것이 핵심이다.총사업비 66억7,000만 원 규모로 추진되는 이번 연구는 2030년 10월까지 진행되며, KAIST 연구진이",
-      "category": "항만·해운",
+      "summary_text": "여수광양항만공사(YGPA, 사장 최관호)는 지난 14일 2026년도 신규직원과 체험형 청년인턴 채용 최종 합격자 17명을 발표했다고 밝혔다.이번 채용에서는 일반직 8명과 무기계약직 2명까지 직원 1... 특히 사무(AI), 기술(기계·AI) 등 AI 특화 직렬을 새롭게 도입해 항만산업의 디지털 전환에 대응할 전문인재 확보에 나섰다.여수광양항만공사는 이번 채용에서 블라인드 채용과 직무능력 중심 평가를... 자동화·기술 관점에서 시사점을 점검할 필요가 있습니다.",
+      "description": "여수광양항만공사(YGPA, 사장 최관호)는 지난 14일 2026년도 신규직원과 체험형 청년인턴 채용 최종 합격자 17명을 발표했다고 밝혔다.이번 채용에서는 일반직 8명과 무기계약직 2명까지 직원 10명과 체험형 청년인턴 7명을 선발했다. 특히 사무(AI), 기술(기계·AI) 등 AI 특화 직렬을 새롭게 도입해 항만산업의 디지털 전환에 대응할 전문인재 확보에 나섰다.여수광양항만공사는 이번 채용에서 블라인드 채용과 직무능력 중심 평가를 기반으로 최근 AI·스마트기기 등을 활용한 신종 부정행위에 대응하기 위해 필기전형의 시험감독 체계를",
+      "category": "자동화·기술",
       "importance": 5,
-      "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
-      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
+      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
+      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
       "keywords": [
-        "거래",
-        "무역금융",
-        "000만",
-        "10월까지"
+        "ai",
+        "여수광양항만공사",
+        "청년인턴",
+        "체험형"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324039",
-      "published": "2026-12-15 12:31",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324090",
+      "published": "2026-12-16 18:32",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "기본정리",
@@ -122,33 +122,33 @@
     },
     {
       "rank": 4,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
-      "display_title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
-      "original_title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Logistics Management",
+      "title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
+      "display_title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
+      "original_title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
       "summary": [
-        "중동 지역 분쟁과 주요국 간 관세 갈등이 이어지고 있음에도 불구하고, 글로벌 무역량은 예상보다 강한 회복력을 보여주고 있어 주목된다.",
-        "국제 공급망이 지정학적 충격에 적응하면서 세계 컨테이너 물동량은 사상 최고 수준을 기록한 것으로 나타났다.최근 컨테이너 무역 통계(CTS)에 따르면 2026년 10월 글로벌 컨테이너 물동량은 1,7...",
-        "이는 전년 대비 5.5% 증가한 수치로, 기존 최고 기록이었던 2025년 8월보다도 약 6% 늘어난 수준이다.특히 올해 글로벌 물류시장은 호르무즈 해협 위기와 중동 지역 지정학적 긴"
+        "November Cass Freight Index posts strong freight shipments and expenditures gains",
+        "The November shipments reading, at 1.073, posted a 6.9% annual increase, and the November expenditures reading...",
+        "항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
       ],
-      "summary_text": "중동 지역 분쟁과 주요국 간 관세 갈등이 이어지고 있음에도 불구하고, 글로벌 무역량은 예상보다 강한 회복력을 보여주고 있어 주목된다. 국제 공급망이 지정학적 충격에 적응하면서 세계 컨테이너 물동량은 사상 최고 수준을 기록한 것으로 나타났다.최근 컨테이너 무역 통계(CTS)에 따르면 2026년 10월 글로벌 컨테이너 물동량은 1,7... 이는 전년 대비 5.5% 증가한 수치로, 기존 최고 기록이었던 2025년 8월보다도 약 6% 늘어난 수준이다.특히 올해 글로벌 물류시장은 호르무즈 해협 위기와 중동 지역 지정학적 긴",
-      "description": "중동 지역 분쟁과 주요국 간 관세 갈등이 이어지고 있음에도 불구하고, 글로벌 무역량은 예상보다 강한 회복력을 보여주고 있어 주목된다. 국제 공급망이 지정학적 충격에 적응하면서 세계 컨테이너 물동량은 사상 최고 수준을 기록한 것으로 나타났다.최근 컨테이너 무역 통계(CTS)에 따르면 2026년 10월 글로벌 컨테이너 물동량은 1,789만TEU를 기록했다. 이는 전년 대비 5.5% 증가한 수치로, 기존 최고 기록이었던 2025년 8월보다도 약 6% 늘어난 수준이다.특히 올해 글로벌 물류시장은 호르무즈 해협 위기와 중동 지역 지정학적 긴",
-      "category": "항만·해운",
+      "summary_text": "November Cass Freight Index posts strong freight shipments and expenditures gains The November shipments reading, at 1.073, posted a 6.9% annual increase, and the November expenditures reading... 항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
+      "description": "The November shipments reading, at 1.073, posted a 6.9% annual increase, and the November expenditures reading, at 4.155, saw a 31.4% annual increase.",
+      "category": "항공·운송",
       "importance": 5,
-      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
-      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
+      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
+      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
       "keywords": [
-        "글로벌",
-        "컨테이너",
-        "무역",
-        "물동량은"
+        "november",
+        "annual",
+        "at",
+        "expenditures"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324038",
-      "published": "2026-12-15 11:19",
+      "link": "https://www.logisticsmgmt.com/article/november_cass_freight_index_posts_strong_freight_shipments_and_expenditures_gains",
+      "published": "2026-12-16 05:06",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "원문표시",
         "summary_status": "기본정리",
         "analysis_status": "fallback"
       }
@@ -157,29 +157,29 @@
       "rank": 5,
       "region": "해외",
       "classification": "해외",
-      "source": "Google News Global",
-      "title": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
-      "display_title": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
-      "original_title": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
+      "source": "Logistics Management",
+      "title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
+      "display_title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
+      "original_title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
       "summary": [
-        "Shipping and Logistics for 2027, Ranked by UBS - Investing.com",
-        "Shipping and Logistics for 2027, Ranked by UBS Investing.com",
-        "항만·해운 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "The November Van TVI, at 229, fell 12% compared to October and was up 5% annually, said DAT.",
+        "The Reefer TVI, at 178, was down 7% compared to October and down 3% annually.",
+        "And the Flatbed TVI, at 255, was off 17% compared to October and was up 2% annually."
       ],
-      "summary_text": "Shipping and Logistics for 2027, Ranked by UBS - Investing.com Shipping and Logistics for 2027, Ranked by UBS Investing.com 항만·해운 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "Shipping and Logistics for 2027, Ranked by UBS Investing.com",
-      "category": "항만·해운",
+      "summary_text": "The November Van TVI, at 229, fell 12% compared to October and was up 5% annually, said DAT. The Reefer TVI, at 178, was down 7% compared to October and down 3% annually. And the Flatbed TVI, at 255, was off 17% compared to October and was up 2% annually.",
+      "description": "The November Van TVI, at 229, fell 12% compared to October and was up 5% annually, said DAT. The Reefer TVI, at 178, was down 7% compared to October and down 3% annually. And the Flatbed TVI, at 255, was off 17% compared to October and was up 2% annually.",
+      "category": "기타",
       "importance": 5,
       "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
-      "content_angle": "항만 경쟁력과 공급망 연결성 관점에서 풀어내는 해설형 콘텐츠로 활용하기 좋습니다.",
+      "content_angle": "오늘의 물류 브리프, 유튜브 해설, 실무 인사이트 정리 콘텐츠로 확장할 수 있습니다.",
       "keywords": [
-        "2027",
-        "by",
-        "com",
-        "investing"
+        "was",
+        "annually",
+        "at",
+        "compared"
       ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPempwWTJ5QmpzbkZGbDdJOGJIbWJuSDlNd2d1SHlEVC0xTjV6VkpfdzBFdlpUd0gweC02N1N6Zm1YeklzLWtfY2t6OUhBU0FjeUNNRnoxN19Zd1cyeS1CUkNSNmdLYmtsdGZBcVdJZ0ZtSkdtNHR3OGg1OGpUY1lubzNsd0JiQ2Znd1lRaF9wclF3ZGFmbTRVX3NHdmNSOVZkQlBWWA?oc=5",
-      "published": "2026-12-16 00:10",
+      "link": "https://www.logisticsmgmt.com/article/rising_import_volumes_tight_capacity_push_truckload_spot_rates_higher_in_november_reports_dat_truckload_volume_index",
+      "published": "2026-12-16 01:04",
       "quality": {
         "title_status": "원문표시",
         "summary_status": "기본정리",
@@ -190,32 +190,33 @@
   "content_ideas": [
     {
       "rank": 1,
-      "topic": "2027년 HMM 해운 동맹 노선 개편과 수에즈 운하 재개 전망",
-      "reason": "수에즈 운하 통항 재개 가능성과 맞물려 2027년에 예정된 유럽·지중해 노선 개편은 수출입 화주들과 물류 기업의 운임 및 스케줄 전략에 직접적인 영향을 미치므로 선제적인 대비책을 제시할 필요가 있습니다.",
-      "video_title": "[물류특강] 2027년 HMM 프리미어 얼라이언스 노선 개편! 수에즈 운하 재개 대비 해운 전략 완벽 해설",
-      "format": "전망형",
+      "topic": "관세청 수출 지원 우수사례를 활용한 물류 비용 절감 전략",
+      "reason": "중소·중견 수출입 기업 실무자들이 관세청의 실제 애로 해소 우수사례를 벤치마킹하여 자사 통관 및 물류비 절감에 직접 적용할 수 있는 실무 팁을 얻을 수 있습니다.",
+      "video_title": "관세청이 인정한 수출 애로해소 우수사례 TOP 12! 우리 회사도 써먹는 물류비 절감 꿀팁",
+      "format": "해설형",
       "based_on_titles": [
-        "HMM 참여 '프리미er 얼라이언스', 2027년 유럽·지중해 노선 개편"
+        "관세청, 수출기업 애로 해소 우수사례 12편 선정"
       ]
     },
     {
       "rank": 2,
-      "topic": "지정학적 리스크 속 역대 최고치를 기록한 글로벌 무역 물동량 분석",
-      "reason": "전쟁과 관세 갈등이라는 악재 속에서도 글로벌 컨테이너 물동량이 사상 최고치를 경신한 원인을 분석함으로써, 실무자들이 현재의 공급망 회복력과 향후 시장 상황을 객관적으로 파악할 수 있도록 돕습니다.",
-      "video_title": "전쟁과 관세 폭탄인데 물동량 역대 최고? 2026 글로벌 공급망의 비밀과 실무 대응법",
-      "format": "해설형",
+      "topic": "항만 물류 현장의 AI 도입과 채용 트렌드 변화 분석",
+      "reason": "여수광양항만공사의 AI 특화 직렬 도입 사례를 통해 물류·항만 산업의 디지털 전환(DX) 속도와 실무자들이 준비해야 할 역량이 무엇인지 점검할 수 있습니다.",
+      "video_title": "항만 물류도 AI가 바꾼다? 여수광양항만공사 채용으로 보는 물류 DX 트렌드와 미래 전망",
+      "format": "전망형",
       "based_on_titles": [
-        "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록"
+        "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성"
       ]
     },
     {
       "rank": 3,
-      "topic": "국제물류 기록 기반 무역금융 검증 기술 도입과 중소 수출입 기업 영향",
-      "reason": "물류 데이터 교차 검증을 통한 무역금융 기술 개발은 중소 수출입 기업의 자금 조달 방식에 큰 변화를 가져올 수 있으므로, 디지털 포워딩 트렌드와 금융 혜택을 실무자 관점에서 알기 쉽게 비교·설명해야 합니다.",
-      "video_title": "[물류IT] 물류 데이터로 대출이 된다고? 포트로직스 무역금융 검증 기술이 바꿀 수출입 시장",
+      "topic": "글로벌 운송 지수(Cass Freight & DAT)로 알아보는 물류 시장 흐름",
+      "reason": "최신 글로벌 물류 및 트럭 운송 지표 상승세를 분석하여, 수출입 화주 및 운송사가 내년도 운임 협상과 공급망 전략을 어떻게 수립해야 할지 인사이트를 제공합니다.",
+      "video_title": "급등하는 글로벌 화물 운송 지수! 11월 데이터로 읽어보는 내년 물류 시장 대전망",
       "format": "설명형",
       "based_on_titles": [
-        "포트로직스, 국제물류 기록 활용해 무역금융 검증 기술 개발 나서"
+        "November Cass Freight Index posts strong freight shipments and expenditures gains",
+        "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index"
       ]
     }
   ]
