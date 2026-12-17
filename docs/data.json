@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 18:41",
-  "analysis_date": "2026-12-16",
+  "generated_at": "2026-12-17 10:59",
+  "analysis_date": "2026-12-17",
   "project_overview": {
     "project_name": "국내외 물류 뉴스 자동 브리핑 및 콘텐츠 아이디어 도출 시스템",
     "purpose": "국내외 물류 뉴스를 자동 수집·정리해 대표가 빠르게 핵심 이슈를 파악하고 콘텐츠 기획에 활용할 수 있도록 돕는 시스템",
@@ -13,12 +13,12 @@
     "final_deliverable": "테오시스 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "금일 물류 시장은 관세청의 수출 지원 정책과 항만 분야의 AI 기술 도입, 그리고 해외 화물 지표 상승 등 디지털 전환과 물동량 변화가 주요 화두입니다. 국내외 정책 및 기술 변화에 선제적으로 대응할 필요가 있습니다.",
-    "국내동향": "관세청이 수출기업 애로 해소 우수사례 12편을 선정하며 지원책을 강화하고 있습니다. 또한 여수광양항만공사가 AI 특화 직렬을 신설하고 AI 인스펙터를 도입하는 등 항만 물류 현장의 디지털 전환과 전문 인재 확보가 가속화되고 있습니다.",
-    "해외동향": "11월 캐스 화물 지수(Cass Freight Index)에서 화물 출하량과 지출이 전년 대비 각각 6.9% 증가하며 강세를 보였습니다. 아울러 수입 물량 증가와 가용 용량(Capacity) 타이트 현상으로 인해 트럭 화물 스팟 운임이 상승 압박을 받고 있습니다.",
-    "리스크포인트": "해외 시장에서 수입 물량 증가와 운송 용량 부족으로 인해 트럭 화물 스팟 운임이 상승하고 있어 운송 비용 관리의 중요성이 커졌습니다. 철저한 비용 분석과 대응 전략 마련이 요구됩니다.",
-    "기회포인트": "관세청의 수출입 기업 지원 사례 확산과 공공부문의 데이터 품질 관리 향상은 관련 기업들의 행정 효율성 제고에 기여할 것입니다. 또한 항만 및 물류 분야의 AI 도입 흐름에 맞춰 내부 운영 효율화를 검토할 기회입니다.",
-    "오늘의한줄": "운송 비용 압박과 디지털 전환 가속화에 맞춰 현장 효율성과 비용 관리를 철저히 점검해야 합니다."
+    "총평": "연말 성수기 미국 물동량이 견조한 증가세를 보이며 글로벌 공급망은 완만한 회복세를 나타내고 있으나, 라스트마일 현장에서는 과부하 리스크가 현실화되고 있습니다. 국내에서는 플랫폼과 항만 물류의 디지털 전환이 가속화되는 모습입니다.",
+    "국내동향": "카페24가 글로벌e와 연동해 국내 브랜드의 해외 D2C 판매 인프라를 구축하면서, 복잡한 통관과 결제 없이 200개국 진출이 가능해졌습니다. 또한 인천항만공사가 AI AX 비전을 선포하고 스마트 복합가치항만 구축을 위한 본격적인 컨트롤타워를 가동했습니다.",
+    "해외동향": "11월 미국행 수입 물동량이 250만 TEU를 기록하며 전년 동기 대비 8.3% 증가해 4개월 연속 상승세를 이어갔습니다. 미 공급관리협회(ISM) 전망에 따르면 내년에도 제조업과 서비스업 전반의 공급망 수요가 완만한 성장 기조를 유지할 것으로 보입니다.",
+    "리스크포인트": "미국 물류 스타트업 유니유니가 크리스마스 배송 마감을 앞두고 소포 픽업을 전격 중단했습니다. 성수기 물량 폭증과 배송 기한 압박이 네트워크 과부하로 이어진 만큼, 연말 성수기 라스트마일 운영 리스크에 대한 철저한 대비가 요구됩니다.",
+    "기회포인트": "이커머스 플랫폼의 글로벌 연동 확대는 크로스보더 물류 수요 증가로 직결될 수 있습니다. 항만 및 물류 센터의 AI 전환 흐름에 발맞춰 운영 효율성을 높이는 기술 도입을 검토할 시점입니다.",
+    "오늘의한줄": "견조한 물동량 증가 속에서 성수기 라스트마일 리스크를 점검하고, 글로벌·디지털 전환 기회를 포착해야 합니다."
   },
   "top_news": [
     {
@@ -26,65 +26,65 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "관세청, 수출기업 애로 해소 우수사례 12편 선정",
-      "display_title": "관세청, 수출기업 애로 해소 우수사례 12편 선정",
-      "original_title": "관세청, 수출기업 애로 해소 우수사례 12편 선정",
+      "title": "카페24, 국내 플랫폼 최초 글로벌e 연동… 해외 D2C 판매 인프라 구축",
+      "display_title": "카페24, 국내 플랫폼 최초 글로벌e 연동… 해외 D2C 판매 인프라 구축",
+      "original_title": "카페24, 국내 플랫폼 첫 글로벌e 연동…해외 판매 원스톱 지원",
       "summary": [
-        "관세청, 수출기업 애로 해소 우수사례 12편 선정",
-        "관세청은 지난 14일 서울본부세관에서 수출입기업 관계자, 관세사, 유관기관 관계자 등 150여 명이 참석한 가운데 ‘2026년 수출기업 지원 우수사례 발표대회’를 개최하고 총 12편의 우수사례를 선...",
-        "정책·공공 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "카페24가 글로벌 크로스보더 이커머스 '글로벌e' 인프라를 자사 플랫폼에 연동했습니다.",
+        "국내 브랜드들은 복잡한 국가별 세금, 통관, 결제 시스템 구축 없이 해외 판매가 가능해졌습니다.",
+        "전 세계 200개국 이상의 소비자들을 대상으로 한 K-브랜드의 해외 진출 장벽이 크게 낮아질 전망입니다."
       ],
-      "summary_text": "관세청, 수출기업 애로 해소 우수사례 12편 선정 관세청은 지난 14일 서울본부세관에서 수출입기업 관계자, 관세사, 유관기관 관계자 등 150여 명이 참석한 가운데 ‘2026년 수출기업 지원 우수사례 발표대회’를 개최하고 총 12편의 우수사례를 선... 정책·공공 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "관세청은 지난 14일 서울본부세관에서 수출입기업 관계자, 관세사, 유관기관 관계자 등 150여 명이 참석한 가운데 ‘2026년 수출기업 지원 우수사례 발표대회’를 개최하고 총 12편의 우수사례를 선정해 시상했다.이번 발표대회는 전국 세관이 기업 현장에서 발굴한 수출 애로 해소 성과를 공유하고 우수사례를 확산함으로써 더 많은 기업이 관세청의 지원 정책을 활용해 실질적인 수출 성과를 창출할 수 있도록 마련됐다.특히 최근 미국의 관세정책 변화와 유럽연합(EU)의 탄소국경조정제도(CBAM) 등 주요국의 통상·환경 정책 변화로 우리 기업의",
-      "category": "정책·공공",
-      "importance": 5,
-      "reason": "정책·제도 변화가 물류 현장과 기업 대응 전략에 직접 영향을 줄 수 있는 이슈입니다.",
-      "content_angle": "정책 변화 해설, 실무 대응 가이드, 업계 영향 분석 콘텐츠로 활용할 수 있습니다.",
+      "summary_text": "카페24가 글로벌 크로스보더 이커머스 '글로벌e' 인프라를 자사 플랫폼에 연동했습니다. 국내 브랜드들은 복잡한 국가별 세금, 통관, 결제 시스템 구축 없이 해외 판매가 가능해졌습니다. 전 세계 200개국 이상의 소비자들을 대상으로 한 K-브랜드의 해외 진출 장벽이 크게 낮아질 전망입니다.",
+      "description": "국내 온라인 브랜드가 복잡한 통관·세금·결제 절차 없이 200여 개국에 판매할 수 있는 '글로벌 올인원' 서비스가 출시됐다.",
+      "category": "창고·물류센터",
+      "importance": 8,
+      "reason": "크로스보더 이커머스 물류 및 풀필먼트 수요가 급증하는 시점에서 국내 셀러들의 글로벌 진출 가속화에 직접적인 영향을 미치는 중요한 인프라 연동 소식입니다.",
+      "content_angle": "해외 직구 및 크로스보더 물류 시장의 변화와 이커머스 플랫폼 연동 전략을 분석하는 콘텐츠로 활용하기 좋습니다.",
       "keywords": [
-        "관계자",
-        "성과를",
-        "수출",
-        "수출기업"
+        "카페24",
+        "글로벌e",
+        "크로스보더",
+        "이커머스물류"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324083",
-      "published": "2026-12-16 17:16",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324108",
+      "published": "2026-12-17 09:39",
       "quality": {
         "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "한국해양교통안전공단, 해양교통 데이터 품질관리 역량 인정받아",
-      "display_title": "한국해양교통안전공단, 해양교통 데이터 품질관리 역량 인정받아",
-      "original_title": "한국해양교통안전공단, 해양교통 데이터 품질관리 역량 인정받아",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Logistics Management",
+      "title": "미국행 수입 물동량, 11월까지 4개월 연속 증가세 기록",
+      "display_title": "미국행 수입 물동량, 11월까지 4개월 연속 증가세 기록",
+      "original_title": "U.S.-bound imports extend growth streak to four months in November, reports S&P Global Market Intelligence",
       "summary": [
-        "한국해양교통안전공단(KOMSA)은 행정안전부가 주관하는 ‘2026년 공공데이터 품질인증’에서 3년 연속 최고등급인 ‘최우수’를 받았다고 16일 밝혔다.",
-        "공공데이터 품질인증은 행정안전부가 공공기관의 데이터 품질관리 체계와 보유 데이터베이스(DB)의 품질 수준을 종합적으로 심사해 우수기관을 인증하는 제도다.행정안전부는 올해 인공지능(AI) 활용을 위한...",
-        "자동화·기술 관점에서 시사점을 점검할 필요가 있습니다."
+        "11월 미국행 수입 물동량이 250만 TEU를 기록하며 전년 동기 대비 8.3% 증가했습니다.",
+        "이로써 9월(9.1%), 10월(14.4%)에 이어 4개월 연속 증가세를 이어가고 있습니다.",
+        "2026년 1~11월 누적 수입량도 전년 대비 3.2% 증가하며 탄탄한 물동량 흐름을 보이고 있습니다."
       ],
-      "summary_text": "한국해양교통안전공단(KOMSA)은 행정안전부가 주관하는 ‘2026년 공공데이터 품질인증’에서 3년 연속 최고등급인 ‘최우수’를 받았다고 16일 밝혔다. 공공데이터 품질인증은 행정안전부가 공공기관의 데이터 품질관리 체계와 보유 데이터베이스(DB)의 품질 수준을 종합적으로 심사해 우수기관을 인증하는 제도다.행정안전부는 올해 인공지능(AI) 활용을 위한... 자동화·기술 관점에서 시사점을 점검할 필요가 있습니다.",
-      "description": "한국해양교통안전공단(KOMSA)은 행정안전부가 주관하는 ‘2026년 공공데이터 품질인증’에서 3년 연속 최고등급인 ‘최우수’를 받았다고 16일 밝혔다. 공공데이터 품질인증은 행정안전부가 공공기관의 데이터 품질관리 체계와 보유 데이터베이스(DB)의 품질 수준을 종합적으로 심사해 우수기관을 인증하는 제도다.행정안전부는 올해 인공지능(AI) 활용을 위한 데이터 개방을 촉진하고자 공공데이터포털에 공개된 파일데이터의 메타데이터(설명, 관련 법령, 키워드 등) 관리에 관한 평가 기준을 신설했다.한국해양교통안전공단은 중장기 데이터 품질관리 계획",
-      "category": "자동화·기술",
-      "importance": 5,
-      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
-      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
+      "summary_text": "11월 미국행 수입 물동량이 250만 TEU를 기록하며 전년 동기 대비 8.3% 증가했습니다. 이로써 9월(9.1%), 10월(14.4%)에 이어 4개월 연속 증가세를 이어가고 있습니다. 2026년 1~11월 누적 수입량도 전년 대비 3.2% 증가하며 탄탄한 물동량 흐름을 보이고 있습니다.",
+      "description": "S&P 글로벌에 따르면 11월 미국행 수입이 250만 TEU로 전년 대비 8.3% 증가하며 성장세를 이어갔다.",
+      "category": "항만·해운",
+      "importance": 9,
+      "reason": "글로벌 해운 시장의 물동량 회복과 해상 운임 흐름을 예측하는 가장 직접적인 실물 경제 지표입니다.",
+      "content_angle": "미국행 해운 물동량 데이터 분석을 통해 글로벌 해상운송 시장의 수요 변화를 진단하는 핵심 콘텐츠로 적합합니다.",
       "keywords": [
-        "데이터",
-        "품질관리",
-        "공공데이터",
-        "한국해양교통안전공단"
+        "물동량",
+        "미국수입",
+        "SP글로벌",
+        "TEU"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324094",
-      "published": "2026-12-16 18:32",
+      "link": "https://www.logisticsmgmt.com/article/u.s_bound_imports_extend_growth_streak_to_four_months_in_november_reports_sp_global_market_intelligence",
+      "published": "2026-12-17 00:57",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -92,65 +92,65 @@
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성",
-      "display_title": "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성",
-      "original_title": "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성",
+      "title": "인천항만공사, 'AI AX 비전 선포식' 개최… 스마트 항만 전환 가속화",
+      "display_title": "인천항만공사, 'AI AX 비전 선포식' 개최… 스마트 항만 전환 가속화",
+      "original_title": "인천항만공사, AI와 데이터 기반 스마트 항만 전환 본격화",
       "summary": [
-        "여수광양항만공사(YGPA, 사장 최관호)는 지난 14일 2026년도 신규직원과 체험형 청년인턴 채용 최종 합격자 17명을 발표했다고 밝혔다.이번 채용에서는 일반직 8명과 무기계약직 2명까지 직원 1...",
-        "특히 사무(AI), 기술(기계·AI) 등 AI 특화 직렬을 새롭게 도입해 항만산업의 디지털 전환에 대응할 전문인재 확보에 나섰다.여수광양항만공사는 이번 채용에서 블라인드 채용과 직무능력 중심 평가를...",
-        "자동화·기술 관점에서 시사점을 점검할 필요가 있습니다."
+        "인천항만공사가 'IPA AX 비전 선포식'을 열고 스마트 복합가치항만 구축을 선언했습니다.",
+        "제1차 AI 전략위원회를 개최하여 인공지능 전환(AX) 전략체계를 심의·의결했습니다.",
+        "지난 10월 AI 가이드라인 제정에 이어 본격적인 실행 단계의 컨트롤타워를 가동합니다."
       ],
-      "summary_text": "여수광양항만공사(YGPA, 사장 최관호)는 지난 14일 2026년도 신규직원과 체험형 청년인턴 채용 최종 합격자 17명을 발표했다고 밝혔다.이번 채용에서는 일반직 8명과 무기계약직 2명까지 직원 1... 특히 사무(AI), 기술(기계·AI) 등 AI 특화 직렬을 새롭게 도입해 항만산업의 디지털 전환에 대응할 전문인재 확보에 나섰다.여수광양항만공사는 이번 채용에서 블라인드 채용과 직무능력 중심 평가를... 자동화·기술 관점에서 시사점을 점검할 필요가 있습니다.",
-      "description": "여수광양항만공사(YGPA, 사장 최관호)는 지난 14일 2026년도 신규직원과 체험형 청년인턴 채용 최종 합격자 17명을 발표했다고 밝혔다.이번 채용에서는 일반직 8명과 무기계약직 2명까지 직원 10명과 체험형 청년인턴 7명을 선발했다. 특히 사무(AI), 기술(기계·AI) 등 AI 특화 직렬을 새롭게 도입해 항만산업의 디지털 전환에 대응할 전문인재 확보에 나섰다.여수광양항만공사는 이번 채용에서 블라인드 채용과 직무능력 중심 평가를 기반으로 최근 AI·스마트기기 등을 활용한 신종 부정행위에 대응하기 위해 필기전형의 시험감독 체계를",
+      "summary_text": "인천항만공사가 'IPA AX 비전 선포식'을 열고 스마트 복합가치항만 구축을 선언했습니다. 제1차 AI 전략위원회를 개최하여 인공지능 전환(AX) 전략체계를 심의·의결했습니다. 지난 10월 AI 가이드라인 제정에 이어 본격적인 실행 단계의 컨트롤타워를 가동합니다.",
+      "description": "인천항만공사가 AI와 데이터를 기반으로 한 스마트 복합가치항만 비전을 선포하고 전사적 컨트롤타워를 가동한다.",
       "category": "자동화·기술",
-      "importance": 5,
-      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
-      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
+      "importance": 8,
+      "reason": "주요 항만 공사가 AI 기반의 스마트 항만으로 본격 전환하고 있음을 보여주며, 항만 물류 자동화 트렌드를 파악하는 데 필수적입니다.",
+      "content_angle": "항만 물류 분야의 인공지능(AI) 도입 현황과 스마트항만 구축 트렌드 분석 콘텐츠로 활용하기 좋습니다.",
       "keywords": [
-        "ai",
-        "여수광양항만공사",
-        "청년인턴",
-        "체험형"
+        "인천항만공사",
+        "스마트항만",
+        "AI전환",
+        "항만자동화"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324090",
+      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324098",
       "published": "2026-12-16 18:32",
       "quality": {
         "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 4,
       "region": "해외",
       "classification": "해외",
-      "source": "Logistics Management",
-      "title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
-      "display_title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
-      "original_title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
+      "source": "Google News Global",
+      "title": "유니유니(UniUni), 크리스마스 배송 마감 앞두고 미국 내 소포 수거 중단",
+      "display_title": "유니유니(UniUni), 크리스마스 배송 마감 앞두고 미국 내 소포 수거 중단",
+      "original_title": "UniUni halts US parcel pickups as Christmas delivery deadline looms - FreightWaves",
       "summary": [
-        "November Cass Freight Index posts strong freight shipments and expenditures gains",
-        "The November shipments reading, at 1.073, posted a 6.9% annual increase, and the November expenditures reading...",
-        "항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다."
+        "물류 스타트업 유니유니가 크리스마스 배송 마감을 앞두고 미국 내 소포 픽업을 중단했습니다.",
+        "성수기 물량 폭증과 배송 기한 압박으로 인해 물류 네트워크에 과부하가 걸린 것으로 분석됩니다.",
+        "미국 이커머스 및 라스트마일 배송 시장의 연말 성수기 리스크를 보여주는 사례입니다."
       ],
-      "summary_text": "November Cass Freight Index posts strong freight shipments and expenditures gains The November shipments reading, at 1.073, posted a 6.9% annual increase, and the November expenditures reading... 항공·운송 관점에서 후속 흐름을 살펴볼 필요가 있습니다.",
-      "description": "The November shipments reading, at 1.073, posted a 6.9% annual increase, and the November expenditures reading, at 4.155, saw a 31.4% annual increase.",
-      "category": "항공·운송",
-      "importance": 5,
-      "reason": "기술 도입은 운영 효율과 가시성 개선에 직결되므로 업계 파급력이 큰 편입니다.",
-      "content_angle": "자동화·디지털 전환 사례와 현장 적용 포인트를 설명하는 콘텐츠에 적합합니다.",
+      "summary_text": "물류 스타트업 유니유니가 크리스마스 배송 마감을 앞두고 미국 내 소포 픽업을 중단했습니다. 성수기 물량 폭증과 배송 기한 압박으로 인해 물류 네트워크에 과부하가 걸린 것으로 분석됩니다. 미국 이커머스 및 라스트마일 배송 시장의 연말 성수기 리스크를 보여주는 사례입니다.",
+      "description": "성탄절 배송 기한 임박과 물류 폭증으로 인해 유니유니가 미국 내 일부 소포 픽업을 일시 중단했다.",
+      "category": "안전·리스크",
+      "importance": 8,
+      "reason": "글로벌 라스트마일 배송 시장의 연말 성수기 병목 현상과 리스크 관리의 중요성을 보여주는 생생한 현장 뉴스입니다.",
+      "content_angle": "글로벌 이커머스 성수기 물류 대란과 라스트마일 배송 기업의 대응 한계를 다루는 인사이트 콘텐츠로 추천합니다.",
       "keywords": [
-        "november",
-        "annual",
-        "at",
-        "expenditures"
+        "UniUni",
+        "라스트마일",
+        "배송중단",
+        "미국물류"
       ],
-      "link": "https://www.logisticsmgmt.com/article/november_cass_freight_index_posts_strong_freight_shipments_and_expenditures_gains",
-      "published": "2026-12-16 05:06",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjRjLTRwcko3a2NJam1naHZGcnFrMWxhVGFnZ2tZb0RNSlVrTWZpWkxOa0ZCQ0xTVDRWZGJXbHE5TGwwRm9xeGdmRjd2ZFFrVnROSzdWaF9uSEIxX3QySXhOZU0tMFladHpKa1hVVHQwbkViWG1rMWU2aGtkTExVRGdNRzhFVTl2ZklkT29KRHVyLVMzZk9lanBJNnNicy0tQjBr?oc=5",
+      "published": "2026-12-17 06:26",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -158,65 +158,66 @@
       "region": "해외",
       "classification": "해외",
       "source": "Logistics Management",
-      "title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
-      "display_title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
-      "original_title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
+      "title": "ISM 반기 전망, 2027년 제조업 및 서비스업 부문 성장 점쳐",
+      "display_title": "ISM 반기 전망, 2027년 제조업 및 서비스업 부문 성장 점쳐",
+      "original_title": "ISM Semiannual Forecast points to growth for manufacturing and services sectors in 2027",
       "summary": [
-        "The November Van TVI, at 229, fell 12% compared to October and was up 5% annually, said DAT.",
-        "The Reefer TVI, at 178, was down 7% compared to October and down 3% annually.",
-        "And the Flatbed TVI, at 255, was off 17% compared to October and was up 2% annually."
+        "미국 공급관리협회(ISM)가 2027년 공급망 계획 전망 보고서를 발표했습니다.",
+        "보고서에 따르면 내년에도 제조업과 서비스업 전반에서 지속적인 성장이 이어질 것으로 보입니다.",
+        "글로벌 경제 및 공급망 수요가 완만한 회복·성장 기조를 유지할 전망입니다."
       ],
-      "summary_text": "The November Van TVI, at 229, fell 12% compared to October and was up 5% annually, said DAT. The Reefer TVI, at 178, was down 7% compared to October and down 3% annually. And the Flatbed TVI, at 255, was off 17% compared to October and was up 2% annually.",
-      "description": "The November Van TVI, at 229, fell 12% compared to October and was up 5% annually, said DAT. The Reefer TVI, at 178, was down 7% compared to October and down 3% annually. And the Flatbed TVI, at 255, was off 17% compared to October and was up 2% annually.",
-      "category": "기타",
-      "importance": 5,
-      "reason": "항만·해운 운영 변화는 공급망 전반의 흐름과 연결되어 주목할 필요가 있습니다.",
-      "content_angle": "오늘의 물류 브리프, 유튜브 해설, 실무 인사이트 정리 콘텐츠로 확장할 수 있습니다.",
+      "summary_text": "미국 공급관리협회(ISM)가 2027년 공급망 계획 전망 보고서를 발표했습니다. 보고서에 따르면 내년에도 제조업과 서비스업 전반에서 지속적인 성장이 이어질 것으로 보입니다. 글로벌 경제 및 공급망 수요가 완만한 회복·성장 기조를 유지할 전망입니다.",
+      "description": "공급관리협회(ISM)의 최신 공급망 계획 전망 보고서에 따르면 내년에도 제조업과 서비스업의 지속적인 성장이 예상된다.",
+      "category": "투자·경영",
+      "importance": 8,
+      "reason": "글로벌 거시경제 및 물류 수요의 향방을 예측하는 데 핵심적인 지표로, 내년도 사업 계획 수립에 영감을 줍니다.",
+      "content_angle": "2027년 글로벌 공급망 및 제조업 경기 전망을 거시적 관점에서 정리하는 브리핑 자료로 활용 가치가 높습니다.",
       "keywords": [
-        "was",
-        "annually",
-        "at",
-        "compared"
+        "ISM",
+        "공급망전망",
+        "제조업성장",
+        "2027년경제"
       ],
-      "link": "https://www.logisticsmgmt.com/article/rising_import_volumes_tight_capacity_push_truckload_spot_rates_higher_in_november_reports_dat_truckload_volume_index",
-      "published": "2026-12-16 01:04",
+      "link": "https://www.logisticsmgmt.com/article/ism_semiannual_forecast_points_to_growth_for_manufacturing_and_services_sectors_in_2027",
+      "published": "2026-12-17 03:14",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     }
   ],
   "content_ideas": [
     {
       "rank": 1,
-      "topic": "관세청 수출 지원 우수사례를 활용한 물류 비용 절감 전략",
-      "reason": "중소·중견 수출입 기업 실무자들이 관세청의 실제 애로 해소 우수사례를 벤치마킹하여 자사 통관 및 물류비 절감에 직접 적용할 수 있는 실무 팁을 얻을 수 있습니다.",
-      "video_title": "관세청이 인정한 수출 애로해소 우수사례 TOP 12! 우리 회사도 써먹는 물류비 절감 꿀팁",
+      "topic": "카페24 글로벌e 연동을 활용한 K-브랜드 역직구 물류 전략",
+      "reason": "해외 진출을 꿈꾸는 국내 이커머스 셀러들에게 세금, 통관, 결제 등 복잡한 실무 장벽이 어떻게 해소되는지 구체적인 프로세스를 짚어주어 실질적인 비즈니스 힌트를 제공할 수 있습니다.",
+      "video_title": "세금·통관 몰라도 된다? 카페24 '글로벌e' 연동으로 해외 판매 완벽 가이드",
       "format": "해설형",
       "based_on_titles": [
-        "관세청, 수출기업 애로 해소 우수사례 12편 선정"
+        "카페24, 국내 플랫폼 최초 글로벌e 연동… 해외 D2C 판매 인프라 구축"
       ]
     },
     {
       "rank": 2,
-      "topic": "항만 물류 현장의 AI 도입과 채용 트렌드 변화 분석",
-      "reason": "여수광양항만공사의 AI 특화 직렬 도입 사례를 통해 물류·항만 산업의 디지털 전환(DX) 속도와 실무자들이 준비해야 할 역량이 무엇인지 점검할 수 있습니다.",
-      "video_title": "항만 물류도 AI가 바꾼다? 여수광양항만공사 채용으로 보는 물류 DX 트렌드와 미래 전망",
-      "format": "전망형",
+      "topic": "미국 연말 물류 대란 리스크 분석과 국내 수출/이커머스 기업의 대응책",
+      "reason": "미국행 물동량이 증가하는 추세 속에서 라스트마일 배송 기업의 픽업 중단 사태는 해외 판매를 하는 실무자들에게 치명적인 리스크이므로, 성수기 물류 관리의 반면교사로 삼기 좋습니다.",
+      "video_title": "미국 물동량은 폭증하는데 픽업 중단이라니? 연말 성수기 물류 리스크 피하는 법",
+      "format": "설명형",
       "based_on_titles": [
-        "여수광양항만공사, AI 인스펙터 도입…공정한 채용환경 조성"
+        "미국행 수입 물동량, 11월까지 4개월 연속 증가세 기록",
+        "유니유니(UniUni), 크리스마스 배송 마감 앞두고 미국 내 소포 수거 중단"
       ]
     },
     {
       "rank": 3,
-      "topic": "글로벌 운송 지수(Cass Freight & DAT)로 알아보는 물류 시장 흐름",
-      "reason": "최신 글로벌 물류 및 트럭 운송 지표 상승세를 분석하여, 수출입 화주 및 운송사가 내년도 운임 협상과 공급망 전략을 어떻게 수립해야 할지 인사이트를 제공합니다.",
-      "video_title": "급등하는 글로벌 화물 운송 지수! 11월 데이터로 읽어보는 내년 물류 시장 대전망",
-      "format": "설명형",
+      "topic": "인천항 AX(인공지능 전환) 선포와 ISM 2027년 전망으로 보는 물류 트렌드",
+      "reason": "항만 자동화 기술 도입과 향후 거시경제 및 공급망 성장 전망을 연결하여, 물류 기업과 종사자들이 다가올 미래 인프라 변화에 어떻게 대비해야 할지 장기적인 시각을 제시합니다.",
+      "video_title": "AI로 무장하는 스마트 항만과 2027년 공급망 전망! 다가올 물류 대변혁 미리보기",
+      "format": "전망형",
       "based_on_titles": [
-        "November Cass Freight Index posts strong freight shipments and expenditures gains",
-        "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index"
+        "인천항만공사, 'AI AX 비전 선포식' 개최… 스마트 항만 전환 가속화",
+        "ISM 반기 전망, 2027년 제조업 및 서비스업 부문 성장 점쳐"
       ]
     }
   ]
