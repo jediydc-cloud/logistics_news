@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 10:07",
-  "analysis_date": "2026-12-27",
+  "generated_at": "2026-12-28 10:51",
+  "analysis_date": "2026-12-28",
   "project_overview": {
     "project_name": "국내외 물류 뉴스 자동 브리핑 및 콘텐츠 아이디어 도출 시스템",
     "purpose": "국내외 물류 뉴스를 자동 수집·정리해 대표가 빠르게 핵심 이슈를 파악하고 콘텐츠 기획에 활용할 수 있도록 돕는 시스템",
@@ -13,74 +13,40 @@
     "final_deliverable": "테오시스 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "오늘은 국내 항만 인프라의 스마트화와 친환경 기술 진전이 있는 반면, 글로벌 라스트마일 시장에서는 수익성 악화로 인한 파산 사례가 발생했습니다. 대내외 물류 환경의 불확실성이 커진 만큼, 재무 건전성 관리와 신기술 도입을 병행하는 전략이 필요합니다.",
-    "국내동향": "울산항만공사가 2027년 예산 중 상당 부분을 AI 스마트 항만 구축에 집중하며 효율성 제고에 나섰습니다. 한국선급과 HD현대 계열사는 부유식 원자력 발전설비(FNPP) 개념승인을 획득해 해양 부문의 친환경 신기술 가능성을 열었습니다. 또한 인천항 내항 1·8부두 재개발 착공으로 항만과 도심 간 연계성이 강화될 전망입니다.",
-    "해외동향": "캐나다 주요 택배사인 유니유니가 경쟁 심화와 비용 압박을 견디지 못하고 운영 중단 및 파산 절차에 돌입했습니다. 글로벌 해운·물류 시장 전반에서 수익성 악화와 유동성 리스크가 현실화되는 양상입니다.",
-    "리스크포인트": "라스트마일 및 택배 시장의 과열 경쟁과 비용 압박이 기업 생존을 위협하는 수준에 이르렀습니다. 무리한 외형 확장보다는 철저한 원가 분석과 유동성 관리가 선행되어야 합니다.",
-    "기회포인트": "항만 분야는 AI 도입과 스마트 물류 인프라 투자로 운영 효율성을 높일 수 있는 국면입니다. 조선·해양 부문의 친환경 미래 에너지 기술 선점은 장기적인 성장 동력이 될 것입니다.",
-    "오늘의한줄": "수익성 중심의 내실 경영과 AI 기반의 스마트 물류 체계 고도화에 집중해야 할 시점입니다."
+    "총평": "물류 시장이 단순 속도와 물량 중심에서 고부가가치 서비스와 구조적 변화로 재편되고 있습니다. 국내외 주요 뉴스를 종합할 때, 장기적인 변동성에 대비한 체질 개선과 특수 물류 역량 확보가 시급한 시점입니다.",
+    "국내동향": "국내 물류 시장의 경쟁 축이 단순 속도에서 '화물 가치' 제고로 이동하고 있어 체질 개선이 요구됩니다. 한편 울산항만공사는 2027년 예산 중 상당 부분을 AI 등 스마트 항만 인프라 구축에 집중 투자하기로 했습니다.",
+    "해외동향": "2027년 글로벌 운임 산정 규칙이 전면 개편될 조짐을 보여 새로운 요금 전략 수립이 필요합니다. 또한 글로벌 해운업계는 위기 대응을 위한 공급망 회복력 강화에 사활을 걸고 있습니다.",
+    "리스크포인트": "글로벌 공급망의 불확실성이 지속되는 가운데, 2027년 예정된 운임 체계 개편은 기존 수익성에 큰 변수가 될 수 있습니다. 이에 대응하지 못할 경우 가격 경쟁력 확보에 차질이 생길 우려가 있습니다.",
+    "기회포인트": "항공기 운항 중단(AOG) 대응 및 항공기 엔진 운송 등 고도의 전문성을 요하는 특수 항공 물류 시장이 투자자들의 큰 관심을 받고 있습니다. 고부가가치 서비스 다변화를 통해 새로운 수익원을 창출할 수 있는 기회입니다.",
+    "오늘의한줄": "속도 경쟁에서 가치 경쟁으로의 패러다임 전환에 맞춰, 고부가가치 서비스 역량과 유연한 운임 전략을 선제적으로 준비해야 합니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "캐나다 택배사 유니유니(UniUni) 운영 중단, 파산 확정",
-      "display_title": "캐나다 택배사 유니유니(UniUni) 운영 중단, 파산 확정",
-      "original_title": "Parcel carrier UniUni ceases Canada operations, completing collapse - FreightWaves",
-      "summary": [
-        "택배사 유니유니가 캐나다 내 모든 운영을 중단하고 파산 절차를 밟았다.",
-        "최근 라스트마일 시장의 경쟁 심화와 비용 압박이 주원인으로 분석된다.",
-        "글로벌 물류·택배 시장의 유동성 위기와 기업 생존 리스크를 보여주는 사례다."
-      ],
-      "summary_text": "택배사 유니유니가 캐나다 내 모든 운영을 중단하고 파산 절차를 밟았다. 최근 라스트마일 시장의 경쟁 심화와 비용 압박이 주원인으로 분석된다. 글로벌 물류·택배 시장의 유동성 위기와 기업 생존 리스크를 보여주는 사례다.",
-      "description": "글로벌 물류망과 라스트마일 시장에서 활동하던 택배사 유니유니가 캐나다 내 사업을 완전히 중단하며 최종 파산에 이르렀습니다.",
-      "category": "안전·리스크",
-      "importance": 8,
-      "reason": "라스트마일 물류 시장의 구조적 위험과 수익성 악화에 따른 파산 사례를 통해 당사 리스크 관리의 반면교사로 삼아야 합니다.",
-      "content_angle": "글로벌 라스트마일 물류의 수익성 한계와 시장 재편 리스크를 분석하는 인사이트 콘텐츠로 활용 가능합니다.",
-      "keywords": [
-        "유니유니",
-        "라스트마일",
-        "택배파산",
-        "캐나다물류"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlpheTN3UTZaVmlNT0VHWkd3RjluUGI3Mlp4NVlaZHZZNEpPaG5FVDRkY0dPU3FRU2xkRktZMGFtdGhQdmZHamx3Ml93NW05VFp0YklTcVdrY0tCY3p4b2ZmMjFSUmUwcFdLcWhxT3pJYjlXd0VNRnVXSUdjTzF2ZTAxVnBha3EyZEdzWU1HZEZielE0NXQzWWlhdThOeThVV2c?oc=5",
-      "published": "2026-12-27 03:37",
-      "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
-    },
-    {
-      "rank": 2,
       "region": "국내",
       "classification": "국내",
-      "source": "물류신문",
-      "title": "한국선급, HD현대중공업·HD한국조선해양 부유식 원자력 발전설비 개념승인(AIP) 수여",
-      "display_title": "한국선급, HD현대중공업·HD한국조선해양 부유식 원자력 발전설비 개념승인(AIP) 수여",
-      "original_title": "한국선급, HD현대중공업·HD한국조선해양 부유식 원자력 발전설비 개념승인",
+      "source": "Google News Korea",
+      "title": "속도 경쟁에서 화물 가치 경쟁으로… 물류 성장축의 변화",
+      "display_title": "속도 경쟁에서 화물 가치 경쟁으로… 물류 성장축의 변화",
+      "original_title": "[산업총평 물류] 속도경쟁서 '화물가치' 경쟁으로…달라진 성장축 - 한스경제",
       "summary": [
-        "한국선급이 HD현대중공업 등과 함께 부유식 원자력 발전설비(FNPP) 개념승인을 마쳤다.",
-        "가압경수로 2기를 탑재해 120MW 전력을 생산하는 바지 형태의 설비다.",
-        "조선·해양 부문의 미래 친환경 에너지 및 신기술 적용 가능성을 열었다."
+        "국내 물류 시장의 핵심 경쟁력이 속도에서 '화물 가치'로 전환되고 있다.",
+        "단순 물량 처리 위주에서 고부가가치 서비스 제공으로 성장축이 이동 중이다.",
+        "물류 기업들의 체질 개선과 서비스 다변화가 요구되는 시점이다."
       ],
-      "summary_text": "한국선급이 HD현대중공업 등과 함께 부유식 원자력 발전설비(FNPP) 개념승인을 마쳤다. 가압경수로 2기를 탑재해 120MW 전력을 생산하는 바지 형태의 설비다. 조선·해양 부문의 미래 친환경 에너지 및 신기술 적용 가능성을 열었다.",
-      "description": "한국선급이 HD현대중공업 및 HD한국조선해양과 공동으로 부유식 원자력 발전설비에 대한 위험도 평가를 거쳐 개념승인을 수여했습니다.",
-      "category": "자동화·기술",
-      "importance": 8,
-      "reason": "차세대 친환경 에너지 설비인 부유식 원전 기술 확보는 향후 해운 및 조선·항만 인프라의 에너지 패러다임 변화를 주도할 핵심 기술입니다.",
-      "content_angle": "미래 해양 모빌리티와 친환경 에너지 인프라 혁신 기술을 다루는 경영진 인사이트로 활용할 수 있습니다.",
+      "summary_text": "국내 물류 시장의 핵심 경쟁력이 속도에서 '화물 가치'로 전환되고 있다. 단순 물량 처리 위주에서 고부가가치 서비스 제공으로 성장축이 이동 중이다. 물류 기업들의 체질 개선과 서비스 다변화가 요구되는 시점이다.",
+      "description": "국내 물류 산업의 패러다임이 단순 빠른 배송 중심에서 고부가가치 화물 중심의 경쟁으로 이동하고 있음을 분석.",
+      "category": "창고·물류센터",
+      "importance": 9,
+      "reason": "물류 산업의 구조적 트렌드 변화를 파악하여 향후 투자 방향과 서비스 포트폴리오를 조정하는 데 핵심적입니다.",
+      "content_angle": "국내 물류 시장의 구조 변화와 신사업 방향성을 제시하는 유튜브 콘텐츠로 다루기 좋습니다.",
       "keywords": [
-        "한국선급",
-        "HD현대중공업",
-        "부유식원자력",
-        "개념승인"
+        "물류성장축",
+        "화물가치",
+        "속도경쟁"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324270",
-      "published": "2026-12-24 16:14",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aM0Q3ck5xelRQNlRLNmlSbk00MG5weUdTN2RyWFBMMTJYM1N2V0hqcWhyTGljVEZNa25RUV9tWkxIbGF1cDJNRFBzdFN4NTFYMEFSUEtSUkhrVHdJVldYZ0hrN29JNkVlSUE40gFvQVVfeXFMTlptMW1FV2ZxODZWalVDTmx2Z0Z4T0lreTNnQUZ1djNBaktsdV9pSVNDQnJ3dTNSdmNneFNPdWt6cFVZV3RGd21ubW9OX2pvYTRTQ0ZGYjNvcFJBYk5feFZ3Rk1NNThRaUJPRmxSUDd3?oc=5",
+      "published": "2026-12-28 10:00",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -88,28 +54,124 @@
       }
     },
     {
+      "rank": 2,
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "2027년 운임 전망: 규칙이 바뀌었다 - 물류 매니지먼트",
+      "display_title": "2027년 운임 전망: 규칙이 바뀌었다 - 물류 매니지먼트",
+      "original_title": "2027 Rate Outlook: The rules have changed - Logistics Management",
+      "summary": [
+        "2027년 물류 운임 산정 규칙이 전면 개편될 조짐이다.",
+        "글로벌 공급망 불확실성에 대응하기 위한 새로운 요금 체계가 대두되고 있다.",
+        "물류 기업은 변동성에 대비한 운임 전략을 재수립해야 한다."
+      ],
+      "summary_text": "2027년 물류 운임 산정 규칙이 전면 개편될 조짐이다. 글로벌 공급망 불확실성에 대응하기 위한 새로운 요금 체계가 대두되고 있다. 물류 기업은 변동성에 대비한 운임 전략을 재수립해야 한다.",
+      "description": "2027년 글로벌 물류 운임 시장의 구조적 변화와 새로운 규칙들을 전망한 분석 기사.",
+      "category": "투자·경영",
+      "importance": 8,
+      "reason": "급변하는 운임 환경에 선제적으로 대응하여 내년도 매출 및 원가 경쟁력을 확보하기 위해 필수적입니다.",
+      "content_angle": "2027년 운임 시장 예측과 경영진의 대응 전략을 다루는 인사이트 콘텐츠로 적합합니다.",
+      "keywords": [
+        "2027운임전망",
+        "물류관리",
+        "공급망전략"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHl4VGtwdHpoNVdSVzNEdWtjV3luLU9NMXE4UzI4aUN0YTRZaXNBemFlRi1YcG9QX2xzX1IycnJaZ08tbWptSnc2blRDSjctQmZZYU9pQUdKYVZnSDVoVV9pclBMbThOTWUyckxUX2RnQ01ZWlhoaGJ1emxYRXVXdS1zUzg?oc=5",
+      "published": "2026-12-28 06:12",
+      "quality": {
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
       "rank": 3,
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "AOG 물류 및 항공기 엔진 운송에 쏠리는 투자자들의 관심",
+      "display_title": "AOG 물류 및 항공기 엔진 운송에 쏠리는 투자자들의 관심",
+      "original_title": "AOG logistics and engine transport draw investor interest - Air Cargo Week",
+      "summary": [
+        "항공기 운항 중단(AOG) 대응 물류 시장이 투자자들의 주목을 받고 있다.",
+        "고도의 전문성이 요구되는 항공 엔진 운송 수요가 증가하는 추세다.",
+        "특수 항공 물류 시장의 수익성과 성장성이 재평가되고 있다."
+      ],
+      "summary_text": "항공기 운항 중단(AOG) 대응 물류 시장이 투자자들의 주목을 받고 있다. 고도의 전문성이 요구되는 항공 엔진 운송 수요가 증가하는 추세다. 특수 항공 물류 시장의 수익성과 성장성이 재평가되고 있다.",
+      "description": "항공기 운항 중단(AOG) 관련 물류와 특수 엔진 운송 분야가 새로운 투자처로 급부상.",
+      "category": "항공·운송",
+      "importance": 8,
+      "reason": "고부가가치 항공 특수물류 분야의 투자 트렌드와 틈새시장 기회를 포착할 수 있습니다.",
+      "content_angle": "틈새 고수익 시장인 항공 특수 물류(AOG)의 비즈니스 가치를 분석하는 콘텐츠로 적합합니다.",
+      "keywords": [
+        "AOG물류",
+        "항공엔진운송",
+        "특수물류투자"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QbEctbHdfTzVOZDNyc3ZXZENEcC1LbEpaVGlnUm1lTGNwR0RXQmoycllac25YYi1tM2gtQkgwVEtKZHZKWXAzaTdRWkhPMXg5TjRXVHlVMXRXQ091VnhkaG9LYjN2X3JJa2ZQZngzVy1mS3c?oc=5",
+      "published": "2026-12-27 18:28",
+      "quality": {
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
+      "rank": 4,
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "글로벌 해운업, 회복력에 승부수를 던지다",
+      "display_title": "글로벌 해운업, 회복력에 승부수를 던지다",
+      "original_title": "Global shipping banks on resilience - BusinessLine",
+      "summary": [
+        "글로벌 해운 시장이 위기 대응을 위한 회복력 강화에 집중하고 있다.",
+        "다양한 리스크 속에서도 안정적인 항로 운영과 리스크 관리가 화두로 떠올랐다.",
+        "해운사들의 탄력적 공급망 구축 노력이 향후 생존을 좌우할 전망이다."
+      ],
+      "summary_text": "글로벌 해운 시장이 위기 대응을 위한 회복력 강화에 집중하고 있다. 다양한 리스크 속에서도 안정적인 항로 운영과 리스크 관리가 화두로 떠올랐다. 해운사들의 탄력적 공급망 구축 노력이 향후 생존을 좌우할 전망이다.",
+      "description": "연이은 글로벌 공급망 충격 속에서 해운 산업이 회복력(Resilience)을 바탕으로 위기를 극복하는 방안을 조명.",
+      "category": "항만·해운",
+      "importance": 7,
+      "reason": "해운 리스크 관리 수준을 점검하고 글로벌 해운 트렌드에 발맞춘 운영 전략을 세우는 데 도움을 줍니다.",
+      "content_angle": "해운 리스크 관리와 회복력 중심의 경영 트렌드를 짚어주는 브리핑 자료로 활용할 수 있습니다.",
+      "keywords": [
+        "글로벌해운",
+        "회복력",
+        "공급망리스크"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNEg0RVQ0czBjVmpwOTNaczBpSHQ3VnVmUVg2cTY2Y05WYUl2Nm1yMzA1a1E1NXhGbmpRcUJaeTV2R3BIRFF6ZG5hTk9RY1NtRHktN1QzZS1vbHNnbVAyR0hSNDRvdUpYVXRvWTFXWjFuem8zbExUUU5vOHBDZTgzbzRaOXJHVlU2bVpBb3AzYmRnVWpsclNCRDJoblprcnJtXzJZYjZldjBKb3lIU3JR0gG2AUFVX3lxTFAzNTlwQkVObm5ndTB4MFZpMzJwYmo0ajJGNDRjZ1E3dGlfMlJycEZGTm1PcnJWckV6RjdWVUFrUkNPUXVmcDNMUnVpbUFxM0FQVU8wTEdHcEVkNjRuS0hjbEo4RFUxdkp5dTl2djJOM2dRV0pmdUxiNGJfdmVDVWFsNkVaOFBUS0kyVmE0UmdKZURRN2tfOXRlY3FJcG9GdzRDUGY4M3hkaGxkUE1lVWJiRmQ2S3pR?oc=5",
+      "published": "2026-12-28 10:16",
+      "quality": {
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
+      "rank": 5,
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "울산항만공사, 2027년도 예산 1,871억 원 확정… AI 스마트 항만 구축 집중",
-      "display_title": "울산항만공사, 2027년도 예산 1,871억 원 확정… AI 스마트 항만 구축 집중",
+      "title": "울산항만공사, 2027년도 예산 1,871억 원 확정… 스마트 항만 집중",
+      "display_title": "울산항만공사, 2027년도 예산 1,871억 원 확정… 스마트 항만 집중",
       "original_title": "울산항만공사, 2027년도 예산 1,871억 원 확정",
       "summary": [
-        "울산항만공사가 2027년도 예산 1,871억 원을 최종 확정했다.",
-        "대규모 시설 유지비 감소로 전체 예산은 줄었으나, AI 등 스마트 항만 구축 투자는 확대된다.",
-        "불필요한 지출을 줄이고 재무 건전성을 확보하면서 미래 기술에 예산을 집중했다."
+        "울산항만공사가 2027년 예산을 1,871억 원으로 최종 확정했다.",
+        "대규모 시설 유지비 감소로 전체 예산은 줄었으나 AI 등 스마트 항만 구축에 투자가 집중된다.",
+        "재무 건전성을 확보하는 동시에 미래 항만 인프라 혁신에 역량을 쏟고 있다."
       ],
-      "summary_text": "울산항만공사가 2027년도 예산 1,871억 원을 최종 확정했다. 대규모 시설 유지비 감소로 전체 예산은 줄었으나, AI 등 스마트 항만 구축 투자는 확대된다. 불필요한 지출을 줄이고 재무 건전성을 확보하면서 미래 기술에 예산을 집중했다.",
-      "description": "울산항만공사가 항만시설 유지관리 사업 완료에 따라 전년 대비 예산을 감액하고, AI 기반 스마트 항만 구축 등 미래 핵심사업에 재원을 집중합니다.",
-      "category": "자동화·기술",
+      "summary_text": "울산항만공사가 2027년 예산을 1,871억 원으로 최종 확정했다. 대규모 시설 유지비 감소로 전체 예산은 줄었으나 AI 등 스마트 항만 구축에 투자가 집중된다. 재무 건전성을 확보하는 동시에 미래 항만 인프라 혁신에 역량을 쏟고 있다.",
+      "description": "울산항만공사가 항만 유지보수 완료에 따라 예산을 전년 대비 감액하되, AI 기반 스마트 항만 구축에 집중.",
+      "category": "항만·해운",
       "importance": 8,
-      "reason": "항만 인프라의 예산 편성이 전통적 시설 유지에서 AI 기반 스마트 항만 구축으로 전면 전환되고 있음을 보여주는 중요한 지표입니다.",
-      "content_angle": "항만 물류 분야의 예산 집행 트렌드와 AI 스마트 항만 투자 전략을 분석하는 인사이트로 활용합니다.",
+      "reason": "국내 주요 항만의 디지털 전환 및 예산 배분 방향을 통해 항만 물류 자동화 트렌드를 읽을 수 있습니다.",
+      "content_angle": "항만 공사의 예산 편성을 통해 읽어내는 AI 스마트 항만 구축 트렌드 분석 브리핑으로 유용합니다.",
       "keywords": [
         "울산항만공사",
         "스마트항만",
-        "AI구축",
+        "AI항만",
         "항만예산"
       ],
       "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324271",
@@ -119,103 +181,38 @@
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
-    },
-    {
-      "rank": 4,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "해양수산부, 인천항 내항 1·8부두 재개발사업 본격 착공",
-      "display_title": "해양수산부, 인천항 내항 1·8부두 재개발사업 본격 착공",
-      "original_title": "해양수산부, 인천항 내항 1·8부두 재개발사업 본격 착공",
-      "summary": [
-        "해양수산부가 인천항 내항 1·8부두 재개발 사업 착공식을 개최했다.",
-        "143년 만에 항만 구역이 도심 속 열린 공간으로 시민들에게 개방된다.",
-        "항만과 도시의 경계를 허물고 지역 경제 및 해양 관광 활성화를 도모한다."
-      ],
-      "summary_text": "해양수산부가 인천항 내항 1·8부두 재개발 사업 착공식을 개최했다. 143년 만에 항만 구역이 도심 속 열린 공간으로 시민들에게 개방된다. 항만과 도시의 경계를 허물고 지역 경제 및 해양 관광 활성화를 도모한다.",
-      "description": "해양수산부가 143년 만에 항만 보안시설로 막혀 있던 인천항 내항 1·8부두를 도심 속 열린 공간으로 탈바꿈시키는 재개발 사업을 본격 착공했습니다.",
-      "category": "항만·해운",
-      "importance": 8,
-      "reason": "항만 유휴 부지의 도심 재개발은 항만 물류 기능의 재배치 및 항만-도시 상생 모델의 핵심이므로 항만 물류 트렌드 파악에 필수적입니다.",
-      "content_angle": "항만 물류 인프라의 도심 재개발 사례와 향후 물류·도시 공간 활용 전략을 다루는 콘텐츠로 적합합니다.",
-      "keywords": [
-        "해양수산부",
-        "인천항내항",
-        "항만재개발",
-        "부두재개발"
-      ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324266",
-      "published": "2026-12-24 16:14",
-      "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
-    },
-    {
-      "rank": 5,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "글로벌 무역 매거진, 2026년 세계 해운을 재정의한 5대 해사 이벤트 선정",
-      "display_title": "글로벌 무역 매거진, 2026년 세계 해운을 재정의한 5대 해사 이벤트 선정",
-      "original_title": "Five Maritime Events That Redefined Global Shipping in 2026 - Global Trade Magazine",
-      "summary": [
-        "글로벌 트레이드 매거진이 2026년을 뒤흔든 5대 해운 이슈를 발표했다.",
-        "공급망 재편과 환경 규제 등 해운 시장의 구조적 변화가 주요하게 다뤄졌다.",
-        "글로벌 해운 시장의 거시적 흐름을 파악하는 핵심 지표를 제공한다."
-      ],
-      "summary_text": "글로벌 트레이드 매거진이 2026년을 뒤흔든 5대 해운 이슈를 발표했다. 공급망 재편과 환경 규제 등 해운 시장의 구조적 변화가 주요하게 다뤄졌다. 글로벌 해운 시장의 거시적 흐름을 파악하는 핵심 지표를 제공한다.",
-      "description": "글로벌 무역 전문 매체가 2026 한 해 동안 전 세계 해운 및 물류 시장에 지대한 영향을 미친 5대 해사 사건을 조명했습니다.",
-      "category": "항만·해운",
-      "importance": 7,
-      "reason": "글로벌 해운 시장의 한 해를 결산하는 거시적 트렌드 파악은 향후 해상 운송 전략 수립에 필수적인 기초 자료가 됩니다.",
-      "content_angle": "글로벌 공급망과 해운 시장의 연말 결산 및 내년도 전망 콘텐츠의 핵심 소재로 좋습니다.",
-      "keywords": [
-        "해운",
-        "글로벌무역",
-        "공급망",
-        "해사이벤트"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXpHblg5VW5MTlAxMVVkZXdOV2pLZW9ySHVnbTRDRjkwdUczVi0wUl9tS3NnZEZvU0UtbGlqV0FhX0F4R21mcE5JazVyMDhyQzQ5aWxBLU1FMHRoeFhXbHluTFB6N2RYU3NyZFl1YlBUTTBIQWFaRWpZdVBmT2pBdnhvVFlEc09GR211VFU2bzZPdXJXWWc?oc=5",
-      "published": "2026-12-26 16:54",
-      "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
     }
   ],
   "content_ideas": [
     {
       "rank": 1,
-      "topic": "글로벌 택배사 유니유니 파산으로 보는 라스트마일 리스크와 생존 전략",
-      "reason": "최근 라스트마일 시장의 경쟁 심화와 비용 압박으로 인한 파산 사례를 분석함으로써, 국내외 물류 기업들과 이커머스 셀러들이 직면한 유동성 위기를 점검하고 실질적인 리스크 관리 방안을 제시할 수 있습니다.",
-      "video_title": "택배사 줄도산 시대? 유니유니 파산으로 알아보는 라스트마일 물류 리스크 점검",
+      "topic": "속도 경쟁에서 화물 가치 경쟁으로의 전환과 물류센터 대응 전략",
+      "reason": "단순 물량 처리에서 고부가가치 서비스로 패러다임이 바뀌는 시점에서, 창고 및 물류센터 운영자들이 실질적으로 체질을 개선하고 수익성을 높이는 방법을 제시하여 실무적 가치가 높습니다.",
+      "video_title": "더 이상 '빠르기만 해서는 안 된다'… 물류센터가 살아남는 고부가가치 서비스 전략",
       "format": "해설형",
       "based_on_titles": [
-        "캐나다 택배사 유니유니(UniUni) 운영 중단, 파산 확정"
+        "속도 경쟁에서 화물 가치 경쟁으로… 물류 성장축의 변화"
       ]
     },
     {
       "rank": 2,
-      "topic": "울산항만공사 예산 개편과 AI 스마트 항만 구축의 미래",
-      "reason": "항만 공공기관의 예산 축소 속에서도 AI 등 신기술 투자가 확대되는 트렌드를 분석하여, 향후 스마트 항만 도입이 물류 현장과 관련 기업들에 미칠 영향과 기회를 시청자에게 전망해 줍니다.",
-      "video_title": "예산 깎아 AI에 올인한 울산항! 2027 대한민국 스마트 항만의 청사진",
+      "topic": "2027년 운임 산정 규칙 개편 대비 물류비 관리 및 계약 전략",
+      "reason": "글로벌 공급망 불확실성에 대응하는 새로운 요금 체계는 화주와 물류 기업 모두에게 직접적인 비용 부담과 직결되므로, 다가올 변화를 미리 예측하고 대비책을 세우는 데 큰 도움이 됩니다.",
+      "video_title": "2027 물류 운임 규칙 전면 개편! 우리 회사 물류비 폭탄 피하는 사전 대응 전략",
       "format": "전망형",
       "based_on_titles": [
-        "울산항만공사, 2027년도 예산 1,871억 원 확정… AI 스마트 항만 구축 집중"
+        "2027년 운임 전망: 규칙이 바뀌었다 - 물류 매니지먼트"
       ]
     },
     {
       "rank": 3,
-      "topic": "부유식 원자력 발전설비(FNPP) 개념승인과 해양 물류·에너지 신기술",
-      "reason": "조선·해양 부문의 미래 친환경 에너지 기술 도입이 해운 및 항만 물류 생태계에 가져올 변화를 알기 쉽게 설명하여, 시청자들이 차세대 물류·해양 기술 트렌드를 미리 파악할 수 있도록 돕습니다.",
-      "video_title": "바다 위에 원전이 뜬다? HD현대가 만든 '부유식 원자력'이 바꿀 해양 물류의 미래",
+      "topic": "고수익 틈새시장인 AOG 특수 항공 물류와 스마트 항만 인프라 투자 동향",
+      "reason": "고도의 전문성이 요구되는 항공기 엔진 운송 등 특수 물류 시장의 성장성과 울산항의 스마트 항만 투자 사례를 함께 조명하여, 투자자와 물류 신사업 기획자들에게 새로운 비즈니스 기회를 발굴할 수 있는 시야를 줍니다.",
+      "video_title": "대기업도 주목하는 고수익 블루오션! AOG 특수 항공 물류와 스마트 항만 트렌드 분석",
       "format": "설명형",
       "based_on_titles": [
-        "한국선급, HD현대중공업·HD한국조선해양 부유식 원자력 발전설비 개념승인(AIP) 수여"
+        "AOG 물류 및 항공기 엔진 운송에 쏠리는 투자자들의 관심",
+        "울산항만공사, 2027년도 예산 1,871억 원 확정… 스마트 항만 집중"
       ]
     }
   ]
