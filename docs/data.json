@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 11:20",
-  "analysis_date": "2027-01-01",
+  "generated_at": "2027-01-02 11:20",
+  "analysis_date": "2027-01-02",
   "project_overview": {
     "project_name": "국내외 물류 뉴스 자동 브리핑 및 콘텐츠 아이디어 도출 시스템",
     "purpose": "국내외 물류 뉴스를 자동 수집·정리해 대표가 빠르게 핵심 이슈를 파악하고 콘텐츠 기획에 활용할 수 있도록 돕는 시스템",
@@ -13,36 +13,67 @@
     "final_deliverable": "테오시스 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "오늘의 물류 브리핑은 항만 자동화 기술 도입부터 글로벌 수요 회복 전망, 신흥시장 협력까지 중장기 경쟁력 확보에 초점이 맞춰져 있습니다. 대내외 정책 변화와 시장 움직임에 맞춘 선제적 대응이 필요한 시점입니다.",
-    "국내동향": "해수부는 에이전틱 AI를 활용한 차세대 항만 운영 기술 개발에 착수하며 물류 자동화를 가속화하고 있습니다. 또한 관세청은 K-푸드 수출 확대를 위한 품목분류 가이드북을 발간해 신속한 통관을 지원하며, 인천항만공사는 인도와의 해운·물류 네트워크 확대를 추진해 공급망 다변화를 꾀하고 있습니다.",
-    "해외동향": "트럭 운송 업계 임원진은 3년간의 침체기를 지나 2027년 본격적인 운송 수요 회복세를 전망하고 있습니다. 이와 함께 미국 투자 분석 기관 잭스가 UPS, FedEx, GXO 등 주요 글로벌 물류 기업들의 실적 전망과 산업 트렌드를 조명하며 거시경제 변화에 따른 대응 전략을 제시했습니다.",
-    "리스크포인트": "식품류의 경우 원재료와 가공 방식에 따른 품목분류 오류 시 통관 지연이나 폐기 우려가 있으므로 철저한 관리가 필요합니다. 또한 2027년 수요 회복기까지 지속될 수 있는 시장 변동성에 대비해 자원 배분의 효율성을 점검해야 합니다.",
-    "기회포인트": "정부의 에이전틱 AI 항만 전략과 인도와의 신흥시장 교역량 확대는 장기적인 물류 효율성과 신규 물동량 확보의 기회입니다. 중장기 수요 반등에 대비해 선제적인 운송 자원과 공급망 전략을 미리 수립하는 것이 유리합니다.",
-    "오늘의한줄": "AI 기반 항만 자동화와 2027년 수요 회복에 대비해 선제적인 물류 운영 전략을 점검해야 합니다."
+    "총평": "중동 정세와 기상 이악으로 해상 운송 비용과 리스크가 커지고 있으며, AI를 활용한 항만 자동화와 공급망 가시성 확보가 핵심 과제로 떠올랐습니다.",
+    "국내동향": "해양수산부가 단순 규칙 기반을 넘어 자율적으로 의사결정하는 '에이전틱 AI' 항만 운영 기술 개발에 착수했습니다. 이는 국내 스마트 항만의 효율성을 높이고 글로벌 기술 경쟁력을 강화하는 계기가 될 것입니다.",
+    "해외동향": "중동 정세 불안으로 컨테이너 해운에 추가 운임 프리미엄이 형성되어 2027년까지 운송 비용 구조의 고착화가 우려됩니다. 또한 원유 운반선 시장의 운임 변동성 심화와 함께 에너지 해상 운송 항로 재편이 진행 중입니다.",
+    "리스크포인트": "새해 캘리포니아 지역의 대규모 폭풍으로 미주 노선 현지 운송 차질과 화물 파손 우려가 커졌습니다. 수출입 물류 기업들은 즉각적인 현지 상황 파악과 함께 보험 리스크 점검이 시급합니다.",
+    "기회포인트": "MG 쉽이 글로벌 공급망 장애 사전 예측 시스템인 'MGS 펄스'를 출시하는 등 리스크 선제 대응 기술이 발전하고 있습니다. 데이터 기반의 물류 가시성 확보 솔루션 도입을 통해 운영 효율을 높일 기회입니다.",
+    "오늘의한줄": "상승하는 해운 운임과 기상 리스크에 대응하기 위해 사전 예측 솔루션과 스마트 항만 기술 도입을 서둘러야 합니다."
   },
   "top_news": [
     {
       "rank": 1,
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "중동 운임 할증료: 2027년 컨테이너 해운의 새로운 현실인가?",
+      "display_title": "중동 운임 할증료: 2027년 컨테이너 해운의 새로운 현실인가?",
+      "original_title": "The Middle East freight premium: A new reality for container shipping in 2027? - Container News",
+      "summary": [
+        "중동 정세 불안으로 컨테이너 해운에 추가적인 운임 프리미엄이 형성되고 있습니다.",
+        "이는 2027년 글로벌 해상 운송 비용 구조의 고착화를 시사합니다.",
+        "해운 선사와 화주들은 지속되는 추가 운임 비용에 대한 장기 대책이 필요합니다."
+      ],
+      "summary_text": "중동 정세 불안으로 컨테이너 해운에 추가적인 운임 프리미엄이 형성되고 있습니다. 이는 2027년 글로벌 해상 운송 비용 구조의 고착화를 시사합니다. 해운 선사와 화주들은 지속되는 추가 운임 비용에 대한 장기 대책이 필요합니다.",
+      "description": "중동 지역의 지정학적 리스크와 해운 시장 변화로 인해 컨테이너 해운 시장에 중동 운임 할증료가 새로운 표준으로 자리 잡고 있습니다.",
+      "category": "항만·해운",
+      "importance": 9,
+      "reason": "글로벌 해상 운임 구조와 물류비 변동에 직접적인 영향을 미치는 핵심 리스크 요소이기 때문입니다.",
+      "content_angle": "글로벌 해운 시장의 운임 동향과 지정학적 리스크를 분석하는 유튜브 콘텐츠 소재로 활용하기 좋습니다.",
+      "keywords": [
+        "중동운임",
+        "컨테이너해운",
+        "해상운임"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pqamJfQWhJaGJhQmNjcU54dGpQUVprSUpjWVhDNDFsdHZVc3JqRjhFZnlDaEM4SWJCR18yUVlSMndLUUd1cTlIRzRxTjBnZnRmM09QV3gwcXlic2VEY3VLQ3NzaUNzOTI4alhERU1KMm9RbWxWQkl3QzBwZUJ3MGZDRk9SSmZ4anJFYm5GMU52YUFKa2hMbG1rUHY2a3MtRjJ4Z0RmWQ?oc=5",
+      "published": "2027-01-01 18:36",
+      "quality": {
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
+      "rank": 2,
       "region": "국내",
       "classification": "국내",
       "source": "물류신문",
-      "title": "해수부, 에이전틱 AI 항만 운영 최적화 기술 개발 추진",
-      "display_title": "해수부, 에이전틱 AI 항만 운영 최적화 기술 개발 추진",
+      "title": "해수부, 에이전틱 AI 활용 항만 운영 최적화 기술 개발 추진",
+      "display_title": "해수부, 에이전틱 AI 활용 항만 운영 최적화 기술 개발 추진",
       "original_title": "해수부, 에이전틱 AI 항만 운영 최적화 기술 개발 추진",
       "summary": [
-        "해수부가 '에이전틱 AI 기반 차세대 항만 운영 기술 개발' 연구 수행기관 공모를 시작함.",
-        "에이전틱 AI는 단순 규칙을 넘어 스스로 판단하고 행동하는 자율형 인공지능 시스템임.",
-        "정부의 '피지컬 AI 항만 전략'의 일환으로 항만 물류 자동화와 효율성이 크게 향상될 전망임."
+        "해수부가 피지컬 AI 항만 전략의 일환으로 에이전틱 AI 항만 기술 개발에 나섭니다.",
+        "단순 규칙 기반을 넘어 자율적으로 의사결정하는 고도화된 AI를 항만에 도입합니다.",
+        "국내 스마트 항만의 효율성과 글로벌 기술 경쟁력을 크게 높일 것으로 기대됩니다."
       ],
-      "summary_text": "해수부가 '에이전틱 AI 기반 차세대 항만 운영 기술 개발' 연구 수행기관 공모를 시작함. 에이전틱 AI는 단순 규칙을 넘어 스스로 판단하고 행동하는 자율형 인공지능 시스템임. 정부의 '피지컬 AI 항만 전략'의 일환으로 항만 물류 자동화와 효율성이 크게 향상될 전망임.",
-      "description": "해양수산부가 자율적으로 의사결정을 내리는 '에이전틱 AI'를 활용한 차세대 항만 운영 기술 개발 사업의 수행기관 공모에 나섰습니다.",
+      "summary_text": "해수부가 피지컬 AI 항만 전략의 일환으로 에이전틱 AI 항만 기술 개발에 나섭니다. 단순 규칙 기반을 넘어 자율적으로 의사결정하는 고도화된 AI를 항만에 도입합니다. 국내 스마트 항만의 효율성과 글로벌 기술 경쟁력을 크게 높일 것으로 기대됩니다.",
+      "description": "해양수산부가 자율적으로 의사결정을 내리는 '에이전틱 AI'를 기반으로 차세대 항만 운영 기술을 개발할 연구 수행기관을 공모합니다.",
       "category": "자동화·기술",
       "importance": 9,
-      "reason": "항만 물류의 완전 자동화 및 지능화를 이끌 핵심 기술 트렌드로, 향후 터미널 운영 효율성에 지대한 영향을 미칩니다.",
-      "content_angle": "스마트 항만과 물류 자동화의 미래를 조망하는 테크 인사이트 콘텐츠로 다루기 좋습니다.",
+      "reason": "스마트 항만 및 물류 자동화의 미래를 결정짓는 핵심 기술 정책이므로 최고 경영자의 지속적인 관심이 필요합니다.",
+      "content_angle": "스마트항만과 물류 자동화 분야의 최신 AI 기술 도입 트렌드를 다루는 핵심 인사이트로 추천합니다.",
       "keywords": [
         "에이전틱AI",
-        "항만운영",
         "스마트항만",
         "해양수산부"
       ],
@@ -55,133 +86,97 @@
       }
     },
     {
-      "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Logistics Management",
-      "title": "트럭 운송 업계 임원진, 2027년 운송 수요 회복세 전망",
-      "display_title": "트럭 운송 업계 임원진, 2027년 운송 수요 회복세 전망",
-      "original_title": "Trucking execs say demand levels forecasts are somewhat bullish for 2027",
-      "summary": [
-        "트럭 운송 업계가 3년간의 수요 침체기를 마치고 2027년 반등을 점치고 있음.",
-        "화물 운송 용량(Capacity)에 대한 시장의 요구가 실제로 증가할 것이라는 기대감이 확산됨.",
-        "물류 시장의 수요 회복에 대비한 선제적 운송 자원 및 전략 수립이 요구됨."
-      ],
-      "summary_text": "트럭 운송 업계가 3년간의 수요 침체기를 마치고 2027년 반등을 점치고 있음. 화물 운송 용량(Capacity)에 대한 시장의 요구가 실제로 증가할 것이라는 기대감이 확산됨. 물류 시장의 수요 회복에 대비한 선제적 운송 자원 및 전략 수립이 요구됨.",
-      "description": "지난 3년간의 침체기를 지나, 트럭 운송 업계 임원진들이 2027년에는 실제 트럭 운송 용량에 대한 수요가 더욱 강세를 보일 것으로 기대하고 있습니다.",
-      "category": "항공·운송",
-      "importance": 8,
-      "reason": "글로벌 육상 운송 시장의 업황 전환 시점을 가늠할 수 있어, 향후 운임 및 용량 계획 수립에 직접적인 참고가 됩니다.",
-      "content_angle": "글로벌 물류 시장 전망 및 트럭킹 업황 회복 시그널 분석 콘텐츠에 적합.",
-      "keywords": [
-        "트럭운송",
-        "운송수요",
-        "물류시장전망",
-        "2027년전망"
-      ],
-      "link": "https://www.logisticsmgmt.com/article/trucking_execs_say_demand_levels_forecasts_are_somewhat_bullish_for_2027",
-      "published": "2026-12-31 00:10",
-      "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
-    },
-    {
       "rank": 3,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "잭스(Zacks), UPS·FedEx·GXO 로지스틱스 포함 물류 산업 전망 조명",
-      "display_title": "잭스(Zacks), UPS·FedEx·GXO 로지스틱스 포함 물류 산업 전망 조명",
-      "original_title": "Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics - TradingView",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "캘리포니아 새해 폭풍 피해, 한국 수출기업의 물류·보험 리스크 점검",
+      "display_title": "캘리포니아 새해 폭풍 피해, 한국 수출기업의 물류·보험 리스크 점검",
+      "original_title": "[ESG특집] 캘리포니아 새해 덮친 폭풍…한국 수출기업이 점검할 물류·보험 리스크 - 데일리연합",
       "summary": [
-        "미국 투자 분석 기관 잭스가 주요 물류·택배 기업(UPS, FedEx, GXO)의 실적 전망을 발표함.",
-        "글로벌 계약 물류 및 특송 시장의 주요 플레이어들의 향후 산업 트렌드와 방향성을 제시함.",
-        "거시경제 변화에 따른 글로벌 물류 기업들의 대응 전략과 투자 가치를 가늠할 수 있음."
+        "새해 캘리포니아 지역에 대규모 폭풍이 발생하여 물류 차질이 우려됩니다.",
+        "현지 운송 지연 및 화물 파손 등에 따른 리스크 관리 필요성이 커졌습니다.",
+        "미주 노선을 이용하는 수출입 물류 기업들의 사전 대비와 보험 점검이 시급합니다."
       ],
-      "summary_text": "미국 투자 분석 기관 잭스가 주요 물류·택배 기업(UPS, FedEx, GXO)의 실적 전망을 발표함. 글로벌 계약 물류 및 특송 시장의 주요 플레이어들의 향후 산업 트렌드와 방향성을 제시함. 거시경제 변화에 따른 글로벌 물류 기업들의 대응 전략과 투자 가치를 가늠할 수 있음.",
-      "description": "미국 금융 분석 매체 잭스가 UPS, 페덱스(FedEx), GXO 로지스틱스 등 주요 글로벌 물류·택배 기업들의 산업 전망과 투자 포인트를 조명했습니다.",
-      "category": "투자·경영",
+      "summary_text": "새해 캘리포니아 지역에 대규모 폭풍이 발생하여 물류 차질이 우려됩니다. 현지 운송 지연 및 화물 파손 등에 따른 리스크 관리 필요성이 커졌습니다. 미주 노선을 이용하는 수출입 물류 기업들의 사전 대비와 보험 점검이 시급합니다.",
+      "description": "미국 캘리포니아 지역을 강타한 새해 폭풍으로 인해 한국 수출기업들이 점검해야 할 물류 및 보험 리스크가 대두되었습니다.",
+      "category": "안전·리스크",
       "importance": 8,
-      "reason": "글로벌 선도 물류 기업들의 실적 및 산업 전망은 전체 물류 시장의 거시적 흐름을 읽는 중요한 나침반입니다.",
-      "content_angle": "글로벌 물류 대기업 동향 및 투자·경영 인사이트 브리핑에 활용.",
+      "reason": "미주 수출입 물류의 거점인 캘리포니아의 기상 악화는 공급망 전반에 직접적인 타격을 줄 수 있기 때문입니다.",
+      "content_angle": "자연재해에 따른 글로벌 공급망 리스크 관리와 보험 대비책을 다루는 인사이트 콘텐츠로 활용할 수 있습니다.",
       "keywords": [
-        "UPS",
-        "FedEx",
-        "GXO로지스틱스",
-        "물류산업전망"
+        "캘리포니아폭풍",
+        "수출물류",
+        "물류리스크"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMm01T2lqU2E1R1hYYk9ZdEhjSThTMENtTVV1eHBpVF9TTmpMYWVDdzB2V0VNV1BYYVktXzJBeUNaVHpMb3VBcDhGYVJVMTRKNzdwTFd2aUZ5cnNJWlFUeWt6aW04aFNzT0ZXSFBZaG13VjhRN0F2dG1EaGlFWkVVT1ZKbVZLVW5NQjFCczJ6cS1PbG5NVGJxYVNheWxWNTlvemdmQXpRZnFSeGlTVTFFUW9Sd3hncVRwMDNTUE1aRWREejg0V3RLd1UwOUU3MFZY?oc=5",
-      "published": "2026-12-31 15:56",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jLTFBZGo2bWpsZEVEbEhuQndBQWRmTnlvbGpyMXQ3eFk2ZEI0ZngzWGw4MlVyVHlqeHpxeDFZRDR5SDVXSXVnWXVWS000VUFWa2RCblByZEtvNzA?oc=5",
+      "published": "2027-01-01 14:10",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 4,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "관세청, K-푸드 수출 통관 지원 '품목분류 가이드북' 발간",
-      "display_title": "관세청, K-푸드 수출 통관 지원 '품목분류 가이드북' 발간",
-      "original_title": "관세청, K-푸드 수출 통관 지원 ‘품목분류 가이드북’ 발간",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "2027년 진입하는 원유 운반선(Dirty Tanker) 운임 변동성 및 항로 변화",
+      "display_title": "2027년 진입하는 원유 운반선(Dirty Tanker) 운임 변동성 및 항로 변화",
+      "original_title": "Dirty Tanker Freight Volatility and Route Shifts Entering 2027 - Global Trade Magazine",
       "summary": [
-        "관세청이 K-푸드 수출 확대를 위한 '품목분류(HS) 가이드북'을 발간함.",
-        "식품류는 원재료와 가공 방식에 따라 분류가 달라져 통관 지연 및 폐기 우려가 큼.",
-        "신속한 통관 지원으로 물류 지연을 방지하고 수출 경쟁력을 높일 것으로 기대됨."
+        "원유 운반선 시장의 운임 변동성이 새해 들어 심화되고 있습니다.",
+        "글로벌 에너지 수급 변화에 따라 주요 해상 운송 항로가 재편되고 있습니다.",
+        "탱커선 운용 전략 및 에너지 물류 시장 모니터링의 중요성이 커졌습니다."
       ],
-      "summary_text": "관세청이 K-푸드 수출 확대를 위한 '품목분류(HS) 가이드북'을 발간함. 식품류는 원재료와 가공 방식에 따라 분류가 달라져 통관 지연 및 폐기 우려가 큼. 신속한 통관 지원으로 물류 지연을 방지하고 수출 경쟁력을 높일 것으로 기대됨.",
-      "description": "관세청이 K-푸드 수출 기업의 통관 불확실성을 해소하고 신속한 통관을 돕기 위해 품목분류(HS) 가이드북을 발간·배포했습니다.",
-      "category": "정책·공공",
-      "importance": 7,
-      "reason": "식품 물류에서 통관 지연은 품질 저하로 직결되므로, 정확한 품목분류 가이드 숙지가 수출입 리스크 관리에 필수적입니다.",
-      "content_angle": "K-푸드 수출 물류 담당자를 위한 통관 지연 예방 가이드 및 실무 팁 콘텐츠로 활용 적합.",
+      "summary_text": "원유 운반선 시장의 운임 변동성이 새해 들어 심화되고 있습니다. 글로벌 에너지 수급 변화에 따라 주요 해상 운송 항로가 재편되고 있습니다. 탱커선 운용 전략 및 에너지 물류 시장 모니터링의 중요성이 커졌습니다.",
+      "description": "2027년을 맞아 원유 운반선(Dirty Tanker) 시장의 운임 변동성이 커지고 주요 운항 항로에 변화가 나타나고 있습니다.",
+      "category": "항만·해운",
+      "importance": 8,
+      "reason": "에너지 물류 및 탱커선 시장의 트렌드 변화는 전체 해운·물류 생태계의 흐름을 파악하는 데 필수적이기 때문입니다.",
+      "content_angle": "에너지 물류 및 탱커선 시장의 2027년 전망을 다루는 전문 인사이트 리포트로 적합합니다.",
       "keywords": [
-        "관세청",
-        "K-푸드",
-        "품목분류",
-        "수출통관"
+        "원유운반선",
+        "탱커선",
+        "해운변동성"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324331",
-      "published": "2026-12-31 09:46",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0RycFFYcG1qOUtXdzBLa0U3WUdEcDgyREViRjhuNW5yelpjR01kWXVtT0F6c2VtQTBVUHJwM0ZkZGVFb1Btd3dadVZuekRadVJjcTNzUHZBaEM5RGFva1FzQjJkTi1RT1hSWVRzYWRqNFg1ZE9NdHI3aDlVYS1pM2tDQmJJV1dJUDA2bEhnQ3RQRDMxRUVMcUt3?oc=5",
+      "published": "2027-01-01 18:04",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 5,
-      "region": "국내",
-      "classification": "국내",
-      "source": "물류신문",
-      "title": "인천항만공사, 인도와 해운·물류 네트워크 확대 추진",
-      "display_title": "인천항만공사, 인도와 해운·물류 네트워크 확대 추진",
-      "original_title": "인천항만공사, 인도와 해운·물류 네트워크 확대 추진",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "MG 쉽, 글로벌 공급망 차질 예측 솔루션 'MGS 펄스' 출시",
+      "display_title": "MG 쉽, 글로벌 공급망 차질 예측 솔루션 'MGS 펄스' 출시",
+      "original_title": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen - The Detroit News",
       "summary": [
-        "인천항만공사가 주한인도대사를 초청해 해운·물류 협력 방안을 논의함.",
-        "글로벌 공급망 다변화 속에서 신흥시장인 인도와의 교역량 확대가 추진 중임.",
-        "대인도 물동량 증가 추세에 맞춰 실질적인 물류 네트워크가 확장될 것으로 보임."
+        "MG 쉽이 공급망 장애 사전 예측 시스템 'MGS 펄스'를 런칭했습니다.",
+        "데이터 기반으로 글로벌 공급망의 잠재적 리스크를 미리 감지할 수 있습니다.",
+        "물류 가시성 확보와 선제적 리스크 관리를 위한 기술 도입 수요가 증가할 것입니다."
       ],
-      "summary_text": "인천항만공사가 주한인도대사를 초청해 해운·물류 협력 방안을 논의함. 글로벌 공급망 다변화 속에서 신흥시장인 인도와의 교역량 확대가 추진 중임. 대인도 물동량 증가 추세에 맞춰 실질적인 물류 네트워크가 확장될 것으로 보임.",
-      "description": "인천항만공사가 주한인도대사 일행과 만나 공급망 다변화를 위한 인도와의 해상 물류 네트워크 강화 및 교역 활성화 방안을 논의했습니다.",
-      "category": "항만·해운",
-      "importance": 7,
-      "reason": "공급망 다변화 관점에서 신흥 거점 국가와의 해운 항만 협력은 향후 물동량 확보와 직결됩니다.",
-      "content_angle": "인도 시장과의 해상 공급망 다변화 전략을 다루는 글로벌 물류 뉴스 브리핑에 적합.",
+      "summary_text": "MG 쉽이 공급망 장애 사전 예측 시스템 'MGS 펄스'를 런칭했습니다. 데이터 기반으로 글로벌 공급망의 잠재적 리스크를 미리 감지할 수 있습니다. 물류 가시성 확보와 선제적 리스크 관리를 위한 기술 도입 수요가 증가할 것입니다.",
+      "description": "MG 쉽이 글로벌 공급망 장애를 사전에 예측할 수 있는 신규 솔루션 'MGS 펄스'를 시장에 선보였습니다.",
+      "category": "자동화·기술",
+      "importance": 8,
+      "reason": "공급망 가시성과 예측 기술은 물류 경쟁력을 좌우하는 핵심 요소이므로 신기술 동향 파악이 중요합니다.",
+      "content_angle": "공급망 리스크를 예방하는 최신 IT 솔루션과 프롭테크/물류테크 트렌드 소개 콘텐츠로 활용할 수 있습니다.",
       "keywords": [
-        "인천항만공사",
-        "인도",
-        "해운물류",
-        "공급망다변화"
+        "공급망예측",
+        "물류테크",
+        "MGS펄스"
       ],
-      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324334",
-      "published": "2026-12-31 09:46",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckhwcW1WMThUWjYtQXBreF9wT1NGSTNpU05kUEl5WHpoUkZlSlljR1A2VXNzMXFYcFNLMUJKWjdUbi1CYXpMSjdYN3dqdjllMC1UeDZUdl9sS0hWNVJDNlhJOFdxUTJCR01GWUVXaTRqZEUtRFZlSjBfVXRsb0JQaU1HcWs3V3UwdUJxQlZQOFdXSUNQODVMamNYa1l3ZXliM2VfOE1WUFZIT2JHTHo3MHpSVDFhNXk3aUtoWl9wNlpNVXRXQzlzbFBkbVhPSUhydHZMRzFjWEhrTXZv?oc=5",
+      "published": "2027-01-02 01:57",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -190,32 +185,34 @@
   "content_ideas": [
     {
       "rank": 1,
-      "topic": "에이전틱 AI 도입에 따른 항만 물류 자동화의 미래와 실무 영향",
-      "reason": "단순 자동화를 넘어 스스로 판단하는 '에이전틱 AI'가 항만 운영에 도입됨에 따라, 물류 현장 실무자와 터미널 운영사들이 다가올 기술 변화에 어떻게 대비해야 하는지 명확한 인사이트를 제공할 수 있기 때문입니다.",
-      "video_title": "컨베이어 벨트 끄고 AI가 일한다? 해수부가 꽂힌 '에이전틱 AI 항만'의 모든 것",
-      "format": "해설형",
+      "topic": "중동 정세 불안에 따른 해상 운임 고착화 및 장기 대응 전략",
+      "reason": "중동 운임 할증료 인상과 탱커선 운임 변동성 심화는 수출입 화주들의 직접적인 원가 상승으로 이어지므로, 2027년을 대비한 실무적이고 장기적인 운송비 절감 대책을 제시하여 시청자들의 실질적인 고민을 해결할 수 있습니다.",
+      "video_title": "컨테이너·탱커 해운 운임 폭등! 2027년 물류비 방어하는 3가지 생존 전략",
+      "format": "전망형",
       "based_on_titles": [
-        "해수부, 에이전틱 AI 항만 운영 최적화 기술 개발 추진"
+        "중동 운임 할증료: 2027년 컨테이너 해운의 새로운 현실인가?",
+        "2027년 진입하는 원유 운반선(Dirty Tanker) 운임 변동성 및 항로 변화"
       ]
     },
     {
       "rank": 2,
-      "topic": "2027년 트럭 운송 수요 회복 대비 선제적 자원 및 전략 수립",
-      "reason": "3년간의 침체기를 겪은 화물 운송 업계가 2027년 반등을 전망하고 있는 시점에서, 차주 및 운송사들이 다가올 수요 폭증기에 맞춰 차량 용량과 물류 전략을 선제적으로 어떻게 세워야 하는지 실질적인 가이드를 줄 수 있습니다.",
-      "video_title": "3년 불황 끝? 2027년 화물 운송 시장 대폭발 온다... 지금 당장 준비해야 할 생존 전략",
-      "format": "전망형",
+      "topic": "캘리포니아 폭풍 피해 사례를 통한 미주 수출입 물류 리스크 관리 및 보험 점검",
+      "reason": "미주 노선을 이용하는 국내 수출 기업들에게 현지 기상 이변에 따른 운송 지연 및 화물 파손은 큰 금전적 손실을 유발하므로, 구체적인 현장 리스크 관리법과 보험 보장 범위 점검 가이드를 제공하여 즉각적인 도움을 줍니다.",
+      "video_title": "미주 수출기업 비상! 캘리포니아 폭풍 물류 대란, 우리 회사 리스크와 보험은 안전한가?",
+      "format": "설명형",
       "based_on_titles": [
-        "트럭 운송 업계 임원진, 2027년 운송 수요 회복세 전망"
+        "캘리포니아 새해 폭풍 피해, 한국 수출기업의 물류·보험 리스크 점검"
       ]
     },
     {
       "rank": 3,
-      "topic": "K-푸드 수출 통관 지연 방지를 위한 품목분류(HS) 가이드북 활용법",
-      "reason": "식품 수출 시 잦은 통관 지연과 폐기로 골머리를 앓는 중소 수출 물류 담당자들에게 관세청의 새로운 가이드북을 활용한 실무 대응법을 상세히 설명하여 즉각적인 업무 적용이 가능하도록 돕기 때문입니다.",
-      "video_title": "세관에서 세월아 네월아? K-푸드 수출 물류 담당자 필수 시청 '품목분류 가이드북' 200% 활용법",
-      "format": "설명형",
+      "topic": "에이전틱 AI와 MGS 펄스를 활용한 스마트 항만 및 공급망 가시성 기술 비교",
+      "reason": "정부 주도의 항만 자율 의사결정 기술과 민간의 공급망 리스크 예측 솔루션 등 최신 물류 IT 기술이 실무에 어떻게 적용될 수 있는지 비교 분석함으로써, 물류 혁신과 효율성 제고에 관심이 많은 현업 실무자들의 기술 도입 의사결정을 도울 수 있습니다.",
+      "video_title": "스스로 생각하는 항만 AI vs 공급망 예측 솔루션, 물류 현장을 바꿀 차세대 기술 총정리",
+      "format": "비교형",
       "based_on_titles": [
-        "관세청, K-푸드 수출 통관 지원 '품목분류 가이드북' 발간"
+        "해수부, 에이전틱 AI 활용 항만 운영 최적화 기술 개발 추진",
+        "MG 쉽, 글로벌 공급망 차질 예측 솔루션 'MGS 펄스' 출시"
       ]
     }
   ]
